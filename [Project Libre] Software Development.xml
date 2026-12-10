@@ -1,0 +1,8316 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ns0:Project xmlns:ns0="http://schemas.microsoft.com/project">
+  
+  
+  
+  
+  
+  
+  <ns0:SaveVersion>14</ns0:SaveVersion>
+  
+  
+  
+  
+  
+  
+  <ns0:Name>Software Development</ns0:Name>
+  
+  
+  
+  
+  
+  
+  <ns0:Title>Software Development</ns0:Title>
+  
+  
+  
+  
+  
+  
+  <ns0:Subject>Software Development Project Schedule</ns0:Subject>
+  
+  
+  
+  
+  
+  
+  <ns0:CreationDate>2026-12-11T01:00:00</ns0:CreationDate>
+  
+  
+  
+  
+  
+  
+  <ns0:LastSaved>2026-12-11T01:00:00</ns0:LastSaved>
+  
+  
+  
+  
+  
+  
+  <ns0:ScheduleFromStart>1</ns0:ScheduleFromStart>
+  
+  
+  
+  
+  
+  
+  <ns0:StartDate>2022-10-25T08:00:00</ns0:StartDate>
+  
+  
+  
+  
+  
+  
+  <ns0:FinishDate>2023-01-03T17:00:00</ns0:FinishDate>
+  
+  
+  
+  
+  
+  
+  <ns0:FYStartDate>1</ns0:FYStartDate>
+  
+  
+  
+  
+  
+  
+  <ns0:CriticalSlackLimit>0</ns0:CriticalSlackLimit>
+  
+  
+  
+  
+  
+  
+  <ns0:CurrencyDigits>2</ns0:CurrencyDigits>
+  
+  
+  
+  
+  
+  
+  <ns0:CurrencySymbol>₹</ns0:CurrencySymbol>
+  
+  
+  
+  
+  
+  
+  <ns0:CurrencyCode>INR</ns0:CurrencyCode>
+  
+  
+  
+  
+  
+  
+  <ns0:CurrencySymbolPosition>0</ns0:CurrencySymbolPosition>
+  
+  
+  
+  
+  
+  
+  <ns0:CalendarUID>1</ns0:CalendarUID>
+  
+  
+  
+  
+  
+  
+  <ns0:DefaultStartTime>08:00:00</ns0:DefaultStartTime>
+  
+  
+  
+  
+  
+  
+  <ns0:DefaultFinishTime>17:00:00</ns0:DefaultFinishTime>
+  
+  
+  
+  
+  
+  
+  <ns0:MinutesPerDay>480</ns0:MinutesPerDay>
+  
+  
+  
+  
+  
+  
+  <ns0:MinutesPerWeek>2400</ns0:MinutesPerWeek>
+  
+  
+  
+  
+  
+  
+  <ns0:DaysPerMonth>20</ns0:DaysPerMonth>
+  
+  
+  
+  
+  
+  
+  <ns0:DefaultTaskType>1</ns0:DefaultTaskType>
+  
+  
+  
+  
+  
+  
+  <ns0:DefaultFixedCostAccrual>3</ns0:DefaultFixedCostAccrual>
+  
+  
+  
+  
+  
+  
+  <ns0:DefaultStandardRate>0</ns0:DefaultStandardRate>
+  
+  
+  
+  
+  
+  
+  <ns0:DefaultOvertimeRate>0</ns0:DefaultOvertimeRate>
+  
+  
+  
+  
+  
+  
+  <ns0:DurationFormat>7</ns0:DurationFormat>
+  
+  
+  
+  
+  
+  
+  <ns0:WorkFormat>2</ns0:WorkFormat>
+  
+  
+  
+  
+  
+  
+  <ns0:NewTasksAreManual>0</ns0:NewTasksAreManual>
+  
+  
+  
+  
+  
+  
+  <ns0:HonorConstraints>1</ns0:HonorConstraints>
+  
+  
+  
+  
+  
+  
+  <ns0:InsertedProjectsLikeSummary>1</ns0:InsertedProjectsLikeSummary>
+  
+  
+  
+  
+  
+  
+  <ns0:MultipleCriticalPaths>0</ns0:MultipleCriticalPaths>
+  
+  
+  
+  
+  
+  
+  <ns0:SpreadActualCost>0</ns0:SpreadActualCost>
+  
+  
+  
+  
+  
+  
+  <ns0:SpreadPercentComplete>0</ns0:SpreadPercentComplete>
+  
+  
+  
+  
+  
+  
+  <ns0:TaskUpdatesResource>1</ns0:TaskUpdatesResource>
+  
+  
+  
+  
+  
+  
+  <ns0:FiscalYearStart>0</ns0:FiscalYearStart>
+  
+  
+  
+  
+  
+  
+  <ns0:WeekStartDay>1</ns0:WeekStartDay>
+  
+  
+  
+  
+  
+  
+  <ns0:CurrentDate>2022-10-25T08:00:00</ns0:CurrentDate>
+  
+  
+  
+  
+  
+  
+  <ns0:StatusDate>2022-10-25T08:00:00</ns0:StatusDate>
+  
+  
+  
+  
+  
+  
+  <ns0:EditableActualCosts>0</ns0:EditableActualCosts>
+  
+  
+  
+  
+  
+  
+  <ns0:ActualsInSync>0</ns0:ActualsInSync>
+  
+  
+  
+  
+  
+  
+  <ns0:RemoveFileProperties>0</ns0:RemoveFileProperties>
+  
+  
+  
+  
+  
+  
+  <ns0:AdminProject>0</ns0:AdminProject>
+  
+  
+  
+  
+  
+  
+  <ns0:MicrosoftProjectServerURL>0</ns0:MicrosoftProjectServerURL>
+  
+  
+  
+  
+  
+  
+  <ns0:Autolink>0</ns0:Autolink>
+  
+  
+  
+  
+  
+  
+  <ns0:NewTaskStartDate>0</ns0:NewTaskStartDate>
+  
+  
+  
+  
+  
+  
+  <ns0:DefaultEarnedValueMethod>0</ns0:DefaultEarnedValueMethod>
+  
+  
+  
+  
+  
+  
+  <ns0:ProjectExternallyEdited>0</ns0:ProjectExternallyEdited>
+  
+  
+  
+  
+  
+  
+  <ns0:Calendars>
+    
+    
+    
+    
+    
+    
+    <ns0:Calendar>
+      
+      
+      
+      
+      
+      
+      <ns0:UID>1</ns0:UID>
+      
+      
+      
+      
+      
+      
+      <ns0:Name>Seven Day Project Calendar</ns0:Name>
+      
+      
+      
+      
+      
+      
+      <ns0:IsBaseCalendar>1</ns0:IsBaseCalendar>
+      
+      
+      
+      
+      
+      
+      <ns0:BaseCalendarUID>-1</ns0:BaseCalendarUID>
+      
+      
+      
+      
+      
+      
+      <ns0:WeekDays>
+        
+        
+        
+        
+        
+        
+        <ns0:WeekDay>
+          
+          
+          
+          
+          
+          
+          <ns0:DayType>1</ns0:DayType>
+          
+          
+          
+          
+          
+          
+          <ns0:DayWorking>1</ns0:DayWorking>
+          
+          
+          
+          
+          
+          
+          <ns0:WorkingTimes>
+            
+            
+            
+            
+            
+            
+            <ns0:WorkingTime>
+              
+              
+              
+              
+              
+              
+              <ns0:FromTime>08:00:00</ns0:FromTime>
+              
+              
+              
+              
+              
+              
+              <ns0:ToTime>12:00:00</ns0:ToTime>
+              
+              
+              
+            
+            
+            
+            </ns0:WorkingTime>
+            
+            
+            
+            
+            
+            
+            <ns0:WorkingTime>
+              
+              
+              
+              
+              
+              
+              <ns0:FromTime>13:00:00</ns0:FromTime>
+              
+              
+              
+              
+              
+              
+              <ns0:ToTime>17:00:00</ns0:ToTime>
+              
+              
+              
+            
+            
+            
+            </ns0:WorkingTime>
+            
+            
+            
+          
+          
+          
+          </ns0:WorkingTimes>
+          
+          
+          
+        
+        
+        
+        </ns0:WeekDay>
+        
+        
+        
+        
+        
+        
+        <ns0:WeekDay>
+          
+          
+          
+          
+          
+          
+          <ns0:DayType>2</ns0:DayType>
+          
+          
+          
+          
+          
+          
+          <ns0:DayWorking>1</ns0:DayWorking>
+          
+          
+          
+          
+          
+          
+          <ns0:WorkingTimes>
+            
+            
+            
+            
+            
+            
+            <ns0:WorkingTime>
+              
+              
+              
+              
+              
+              
+              <ns0:FromTime>08:00:00</ns0:FromTime>
+              
+              
+              
+              
+              
+              
+              <ns0:ToTime>12:00:00</ns0:ToTime>
+              
+              
+              
+            
+            
+            
+            </ns0:WorkingTime>
+            
+            
+            
+            
+            
+            
+            <ns0:WorkingTime>
+              
+              
+              
+              
+              
+              
+              <ns0:FromTime>13:00:00</ns0:FromTime>
+              
+              
+              
+              
+              
+              
+              <ns0:ToTime>17:00:00</ns0:ToTime>
+              
+              
+              
+            
+            
+            
+            </ns0:WorkingTime>
+            
+            
+            
+          
+          
+          
+          </ns0:WorkingTimes>
+          
+          
+          
+        
+        
+        
+        </ns0:WeekDay>
+        
+        
+        
+        
+        
+        
+        <ns0:WeekDay>
+          
+          
+          
+          
+          
+          
+          <ns0:DayType>3</ns0:DayType>
+          
+          
+          
+          
+          
+          
+          <ns0:DayWorking>1</ns0:DayWorking>
+          
+          
+          
+          
+          
+          
+          <ns0:WorkingTimes>
+            
+            
+            
+            
+            
+            
+            <ns0:WorkingTime>
+              
+              
+              
+              
+              
+              
+              <ns0:FromTime>08:00:00</ns0:FromTime>
+              
+              
+              
+              
+              
+              
+              <ns0:ToTime>12:00:00</ns0:ToTime>
+              
+              
+              
+            
+            
+            
+            </ns0:WorkingTime>
+            
+            
+            
+            
+            
+            
+            <ns0:WorkingTime>
+              
+              
+              
+              
+              
+              
+              <ns0:FromTime>13:00:00</ns0:FromTime>
+              
+              
+              
+              
+              
+              
+              <ns0:ToTime>17:00:00</ns0:ToTime>
+              
+              
+              
+            
+            
+            
+            </ns0:WorkingTime>
+            
+            
+            
+          
+          
+          
+          </ns0:WorkingTimes>
+          
+          
+          
+        
+        
+        
+        </ns0:WeekDay>
+        
+        
+        
+        
+        
+        
+        <ns0:WeekDay>
+          
+          
+          
+          
+          
+          
+          <ns0:DayType>4</ns0:DayType>
+          
+          
+          
+          
+          
+          
+          <ns0:DayWorking>1</ns0:DayWorking>
+          
+          
+          
+          
+          
+          
+          <ns0:WorkingTimes>
+            
+            
+            
+            
+            
+            
+            <ns0:WorkingTime>
+              
+              
+              
+              
+              
+              
+              <ns0:FromTime>08:00:00</ns0:FromTime>
+              
+              
+              
+              
+              
+              
+              <ns0:ToTime>12:00:00</ns0:ToTime>
+              
+              
+              
+            
+            
+            
+            </ns0:WorkingTime>
+            
+            
+            
+            
+            
+            
+            <ns0:WorkingTime>
+              
+              
+              
+              
+              
+              
+              <ns0:FromTime>13:00:00</ns0:FromTime>
+              
+              
+              
+              
+              
+              
+              <ns0:ToTime>17:00:00</ns0:ToTime>
+              
+              
+              
+            
+            
+            
+            </ns0:WorkingTime>
+            
+            
+            
+          
+          
+          
+          </ns0:WorkingTimes>
+          
+          
+          
+        
+        
+        
+        </ns0:WeekDay>
+        
+        
+        
+        
+        
+        
+        <ns0:WeekDay>
+          
+          
+          
+          
+          
+          
+          <ns0:DayType>5</ns0:DayType>
+          
+          
+          
+          
+          
+          
+          <ns0:DayWorking>1</ns0:DayWorking>
+          
+          
+          
+          
+          
+          
+          <ns0:WorkingTimes>
+            
+            
+            
+            
+            
+            
+            <ns0:WorkingTime>
+              
+              
+              
+              
+              
+              
+              <ns0:FromTime>08:00:00</ns0:FromTime>
+              
+              
+              
+              
+              
+              
+              <ns0:ToTime>12:00:00</ns0:ToTime>
+              
+              
+              
+            
+            
+            
+            </ns0:WorkingTime>
+            
+            
+            
+            
+            
+            
+            <ns0:WorkingTime>
+              
+              
+              
+              
+              
+              
+              <ns0:FromTime>13:00:00</ns0:FromTime>
+              
+              
+              
+              
+              
+              
+              <ns0:ToTime>17:00:00</ns0:ToTime>
+              
+              
+              
+            
+            
+            
+            </ns0:WorkingTime>
+            
+            
+            
+          
+          
+          
+          </ns0:WorkingTimes>
+          
+          
+          
+        
+        
+        
+        </ns0:WeekDay>
+        
+        
+        
+        
+        
+        
+        <ns0:WeekDay>
+          
+          
+          
+          
+          
+          
+          <ns0:DayType>6</ns0:DayType>
+          
+          
+          
+          
+          
+          
+          <ns0:DayWorking>1</ns0:DayWorking>
+          
+          
+          
+          
+          
+          
+          <ns0:WorkingTimes>
+            
+            
+            
+            
+            
+            
+            <ns0:WorkingTime>
+              
+              
+              
+              
+              
+              
+              <ns0:FromTime>08:00:00</ns0:FromTime>
+              
+              
+              
+              
+              
+              
+              <ns0:ToTime>12:00:00</ns0:ToTime>
+              
+              
+              
+            
+            
+            
+            </ns0:WorkingTime>
+            
+            
+            
+            
+            
+            
+            <ns0:WorkingTime>
+              
+              
+              
+              
+              
+              
+              <ns0:FromTime>13:00:00</ns0:FromTime>
+              
+              
+              
+              
+              
+              
+              <ns0:ToTime>17:00:00</ns0:ToTime>
+              
+              
+              
+            
+            
+            
+            </ns0:WorkingTime>
+            
+            
+            
+          
+          
+          
+          </ns0:WorkingTimes>
+          
+          
+          
+        
+        
+        
+        </ns0:WeekDay>
+        
+        
+        
+        
+        
+        
+        <ns0:WeekDay>
+          
+          
+          
+          
+          
+          
+          <ns0:DayType>7</ns0:DayType>
+          
+          
+          
+          
+          
+          
+          <ns0:DayWorking>1</ns0:DayWorking>
+          
+          
+          
+          
+          
+          
+          <ns0:WorkingTimes>
+            
+            
+            
+            
+            
+            
+            <ns0:WorkingTime>
+              
+              
+              
+              
+              
+              
+              <ns0:FromTime>08:00:00</ns0:FromTime>
+              
+              
+              
+              
+              
+              
+              <ns0:ToTime>12:00:00</ns0:ToTime>
+              
+              
+              
+            
+            
+            
+            </ns0:WorkingTime>
+            
+            
+            
+            
+            
+            
+            <ns0:WorkingTime>
+              
+              
+              
+              
+              
+              
+              <ns0:FromTime>13:00:00</ns0:FromTime>
+              
+              
+              
+              
+              
+              
+              <ns0:ToTime>17:00:00</ns0:ToTime>
+              
+              
+              
+            
+            
+            
+            </ns0:WorkingTime>
+            
+            
+            
+          
+          
+          
+          </ns0:WorkingTimes>
+          
+          
+          
+        
+        
+        
+        </ns0:WeekDay>
+        
+        
+        
+      
+      
+      
+      </ns0:WeekDays>
+      
+      
+      
+    
+    
+    
+    </ns0:Calendar>
+    
+    
+    
+  
+  
+  
+  </ns0:Calendars>
+  
+  
+  
+  
+  
+  
+  <ns0:Tasks>
+    
+    
+    
+    
+    
+    
+    <ns0:Task>
+      
+      
+      
+      
+      
+      
+      <ns0:UID>0</ns0:UID>
+      
+      
+      
+      
+      
+      
+      <ns0:ID>0</ns0:ID>
+      
+      
+      
+      
+      
+      
+      <ns0:Name>Software Development</ns0:Name>
+      
+      
+      
+      
+      
+      
+      <ns0:Type>1</ns0:Type>
+      
+      
+      
+      
+      
+      
+      <ns0:IsNull>0</ns0:IsNull>
+      
+      
+      
+      
+      
+      
+      <ns0:CreateDate>2026-12-11T01:00:00</ns0:CreateDate>
+      
+      
+      
+      
+      
+      
+      <ns0:WBS>0</ns0:WBS>
+      
+      
+      
+      
+      
+      
+      <ns0:OutlineNumber>0</ns0:OutlineNumber>
+      
+      
+      
+      
+      
+      
+      <ns0:OutlineLevel>0</ns0:OutlineLevel>
+      
+      
+      
+      
+      
+      
+      <ns0:Priority>500</ns0:Priority>
+      
+      
+      
+      
+      
+      
+      <ns0:Start>2022-10-25T08:00:00</ns0:Start>
+      
+      
+      
+      
+      
+      
+      <ns0:Finish>2023-01-03T17:00:00</ns0:Finish>
+      
+      
+      
+      
+      
+      
+      <ns0:Duration>PT568H0M0S</ns0:Duration>
+      
+      
+      
+      
+      
+      
+      <ns0:DurationFormat>7</ns0:DurationFormat>
+      
+      
+      
+      
+      
+      
+      <ns0:Work>PT0H0M0S</ns0:Work>
+      
+      
+      
+      
+      
+      
+      <ns0:PercentComplete>0</ns0:PercentComplete>
+      
+      
+      
+      
+      
+      
+      <ns0:Summary>1</ns0:Summary>
+      
+      
+      
+      
+      
+      
+      <ns0:Milestone>0</ns0:Milestone>
+      
+      
+      
+      
+      
+      
+      <ns0:CalendarUID>1</ns0:CalendarUID>
+      
+      
+      
+      
+      
+      
+      <ns0:ConstraintType>0</ns0:ConstraintType>
+      
+      
+      
+      
+      
+      
+      <ns0:EffortDriven>0</ns0:EffortDriven>
+      
+      
+      
+      
+      
+      
+      <ns0:Recurring>0</ns0:Recurring>
+      
+      
+      
+      
+      
+      
+      <ns0:OverAllocated>0</ns0:OverAllocated>
+      
+      
+      
+      
+      
+      
+      <ns0:Estimated>0</ns0:Estimated>
+      
+      
+      
+      
+      
+      
+      <ns0:IgnoreResourceCalendar>1</ns0:IgnoreResourceCalendar>
+      
+      
+      
+      
+      
+      
+      <ns0:HideBar>0</ns0:HideBar>
+      
+      
+      
+      
+      
+      
+      <ns0:Rollup>0</ns0:Rollup>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWS>0</ns0:BCWS>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWP>0</ns0:BCWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ACWP>0</ns0:ACWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualCost>0</ns0:ActualCost>
+      
+      
+      
+      
+      
+      
+      <ns0:Cost>0</ns0:Cost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCost>0</ns0:FixedCost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCostAccrual>3</ns0:FixedCostAccrual>
+      
+      
+      
+      
+      
+      
+      <ns0:FreeSlack>0</ns0:FreeSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:TotalSlack>0</ns0:TotalSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:Critical>0</ns0:Critical>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubproject>0</ns0:IsSubproject>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubprojectReadOnly>0</ns0:IsSubprojectReadOnly>
+      
+      
+      
+      
+      
+      
+      <ns0:ExternalTask>0</ns0:ExternalTask>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualDuration>PT0H0M0S</ns0:ActualDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:RemainingDuration>PT568H0M0S</ns0:RemainingDuration>
+      
+      
+      
+    
+    
+    
+    </ns0:Task>
+    
+    
+    
+    
+    
+    
+    <ns0:Task>
+      
+      
+      
+      
+      
+      
+      <ns0:UID>1</ns0:UID>
+      
+      
+      
+      
+      
+      
+      <ns0:ID>1</ns0:ID>
+      
+      
+      
+      
+      
+      
+      <ns0:Name>Requirements Analysis</ns0:Name>
+      
+      
+      
+      
+      
+      
+      <ns0:Type>1</ns0:Type>
+      
+      
+      
+      
+      
+      
+      <ns0:IsNull>0</ns0:IsNull>
+      
+      
+      
+      
+      
+      
+      <ns0:CreateDate>2026-12-11T01:00:00</ns0:CreateDate>
+      
+      
+      
+      
+      
+      
+      <ns0:OutlineLevel>1</ns0:OutlineLevel>
+      
+      
+      
+      
+      
+      
+      <ns0:Priority>500</ns0:Priority>
+      
+      
+      
+      
+      
+      
+      <ns0:Start>2022-10-25T08:00:00</ns0:Start>
+      
+      
+      
+      
+      
+      
+      <ns0:Finish>2022-12-03T17:00:00</ns0:Finish>
+      
+      
+      
+      
+      
+      
+      <ns0:Duration>PT200H0M0S</ns0:Duration>
+      
+      
+      
+      
+      
+      
+      <ns0:DurationFormat>7</ns0:DurationFormat>
+      
+      
+      
+      
+      
+      
+      <ns0:Work>PT0H0M0S</ns0:Work>
+      
+      
+      
+      
+      
+      
+      <ns0:PercentComplete>0</ns0:PercentComplete>
+      
+      
+      
+      
+      
+      
+      <ns0:Summary>1</ns0:Summary>
+      
+      
+      
+      
+      
+      
+      <ns0:Milestone>0</ns0:Milestone>
+      
+      
+      
+      
+      
+      
+      <ns0:CalendarUID>1</ns0:CalendarUID>
+      
+      
+      
+      
+      
+      
+      <ns0:ConstraintType>0</ns0:ConstraintType>
+      
+      
+      
+      
+      
+      
+      <ns0:EffortDriven>0</ns0:EffortDriven>
+      
+      
+      
+      
+      
+      
+      <ns0:Recurring>0</ns0:Recurring>
+      
+      
+      
+      
+      
+      
+      <ns0:OverAllocated>0</ns0:OverAllocated>
+      
+      
+      
+      
+      
+      
+      <ns0:Estimated>0</ns0:Estimated>
+      
+      
+      
+      
+      
+      
+      <ns0:IgnoreResourceCalendar>1</ns0:IgnoreResourceCalendar>
+      
+      
+      
+      
+      
+      
+      <ns0:HideBar>0</ns0:HideBar>
+      
+      
+      
+      
+      
+      
+      <ns0:Rollup>0</ns0:Rollup>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWS>0</ns0:BCWS>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWP>0</ns0:BCWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ACWP>0</ns0:ACWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualCost>0</ns0:ActualCost>
+      
+      
+      
+      
+      
+      
+      <ns0:Cost>0</ns0:Cost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCost>0</ns0:FixedCost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCostAccrual>3</ns0:FixedCostAccrual>
+      
+      
+      
+      
+      
+      
+      <ns0:FreeSlack>0</ns0:FreeSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:TotalSlack>0</ns0:TotalSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:Critical>0</ns0:Critical>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubproject>0</ns0:IsSubproject>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubprojectReadOnly>0</ns0:IsSubprojectReadOnly>
+      
+      
+      
+      
+      
+      
+      <ns0:ExternalTask>0</ns0:ExternalTask>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualDuration>PT0H0M0S</ns0:ActualDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:RemainingDuration>PT200H0M0S</ns0:RemainingDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:WBS>1</ns0:WBS>
+      
+      
+      <ns0:OutlineNumber>1</ns0:OutlineNumber>
+      
+    
+    </ns0:Task>
+    
+    
+    
+    
+    
+    
+    <ns0:Task>
+      
+      
+      
+      
+      
+      
+      <ns0:UID>2</ns0:UID>
+      
+      
+      
+      
+      
+      
+      <ns0:ID>2</ns0:ID>
+      
+      
+      
+      
+      
+      
+      <ns0:Name>Market Research</ns0:Name>
+      
+      
+      
+      
+      
+      
+      <ns0:Type>1</ns0:Type>
+      
+      
+      
+      
+      
+      
+      <ns0:IsNull>0</ns0:IsNull>
+      
+      
+      
+      
+      
+      
+      <ns0:CreateDate>2026-12-11T01:00:00</ns0:CreateDate>
+      
+      
+      
+      
+      
+      
+      <ns0:OutlineLevel>2</ns0:OutlineLevel>
+      
+      
+      
+      
+      
+      
+      <ns0:Priority>500</ns0:Priority>
+      
+      
+      
+      
+      
+      
+      <ns0:Start>2022-10-25T08:00:00</ns0:Start>
+      
+      
+      
+      
+      
+      
+      <ns0:Finish>2022-11-04T17:00:00</ns0:Finish>
+      
+      
+      
+      
+      
+      
+      <ns0:Duration>PT56H0M0S</ns0:Duration>
+      
+      
+      
+      
+      
+      
+      <ns0:DurationFormat>7</ns0:DurationFormat>
+      
+      
+      
+      
+      
+      
+      <ns0:Work>PT0H0M0S</ns0:Work>
+      
+      
+      
+      
+      
+      
+      <ns0:PercentComplete>0</ns0:PercentComplete>
+      
+      
+      
+      
+      
+      
+      <ns0:Summary>0</ns0:Summary>
+      
+      
+      
+      
+      
+      
+      <ns0:Milestone>0</ns0:Milestone>
+      
+      
+      
+      
+      
+      
+      <ns0:CalendarUID>1</ns0:CalendarUID>
+      
+      
+      
+      
+      
+      
+      <ns0:ConstraintType>0</ns0:ConstraintType>
+      
+      
+      
+      
+      
+      
+      <ns0:EffortDriven>0</ns0:EffortDriven>
+      
+      
+      
+      
+      
+      
+      <ns0:Recurring>0</ns0:Recurring>
+      
+      
+      
+      
+      
+      
+      <ns0:OverAllocated>0</ns0:OverAllocated>
+      
+      
+      
+      
+      
+      
+      <ns0:Estimated>0</ns0:Estimated>
+      
+      
+      
+      
+      
+      
+      <ns0:IgnoreResourceCalendar>1</ns0:IgnoreResourceCalendar>
+      
+      
+      
+      
+      
+      
+      <ns0:HideBar>0</ns0:HideBar>
+      
+      
+      
+      
+      
+      
+      <ns0:Rollup>0</ns0:Rollup>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWS>0</ns0:BCWS>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWP>0</ns0:BCWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ACWP>0</ns0:ACWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualCost>0</ns0:ActualCost>
+      
+      
+      
+      
+      
+      
+      <ns0:Cost>0</ns0:Cost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCost>0</ns0:FixedCost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCostAccrual>3</ns0:FixedCostAccrual>
+      
+      
+      
+      
+      
+      
+      <ns0:FreeSlack>0</ns0:FreeSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:TotalSlack>0</ns0:TotalSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:Critical>0</ns0:Critical>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubproject>0</ns0:IsSubproject>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubprojectReadOnly>0</ns0:IsSubprojectReadOnly>
+      
+      
+      
+      
+      
+      
+      <ns0:ExternalTask>0</ns0:ExternalTask>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualDuration>PT0H0M0S</ns0:ActualDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:RemainingDuration>PT56H0M0S</ns0:RemainingDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:WBS>1.1</ns0:WBS>
+      
+      
+      <ns0:OutlineNumber>1.1</ns0:OutlineNumber>
+      
+    
+    </ns0:Task>
+    
+    
+    
+    
+    
+    
+    <ns0:Task>
+      
+      
+      
+      
+      
+      
+      <ns0:UID>3</ns0:UID>
+      
+      
+      
+      
+      
+      
+      <ns0:ID>3</ns0:ID>
+      
+      
+      
+      
+      
+      
+      <ns0:Name>Brainstorming</ns0:Name>
+      
+      
+      
+      
+      
+      
+      <ns0:Type>1</ns0:Type>
+      
+      
+      
+      
+      
+      
+      <ns0:IsNull>0</ns0:IsNull>
+      
+      
+      
+      
+      
+      
+      <ns0:CreateDate>2026-12-11T01:00:00</ns0:CreateDate>
+      
+      
+      
+      
+      
+      
+      <ns0:OutlineLevel>2</ns0:OutlineLevel>
+      
+      
+      
+      
+      
+      
+      <ns0:Priority>500</ns0:Priority>
+      
+      
+      
+      
+      
+      
+      <ns0:Start>2022-10-26T08:00:00</ns0:Start>
+      
+      
+      
+      
+      
+      
+      <ns0:Finish>2022-10-26T17:00:00</ns0:Finish>
+      
+      
+      
+      
+      
+      
+      <ns0:Duration>PT8H0M0S</ns0:Duration>
+      
+      
+      
+      
+      
+      
+      <ns0:DurationFormat>7</ns0:DurationFormat>
+      
+      
+      
+      
+      
+      
+      <ns0:Work>PT0H0M0S</ns0:Work>
+      
+      
+      
+      
+      
+      
+      <ns0:PercentComplete>0</ns0:PercentComplete>
+      
+      
+      
+      
+      
+      
+      <ns0:Summary>0</ns0:Summary>
+      
+      
+      
+      
+      
+      
+      <ns0:Milestone>0</ns0:Milestone>
+      
+      
+      
+      
+      
+      
+      <ns0:CalendarUID>1</ns0:CalendarUID>
+      
+      
+      
+      
+      
+      
+      <ns0:ConstraintType>0</ns0:ConstraintType>
+      
+      
+      
+      
+      
+      
+      <ns0:EffortDriven>0</ns0:EffortDriven>
+      
+      
+      
+      
+      
+      
+      <ns0:Recurring>0</ns0:Recurring>
+      
+      
+      
+      
+      
+      
+      <ns0:OverAllocated>0</ns0:OverAllocated>
+      
+      
+      
+      
+      
+      
+      <ns0:Estimated>0</ns0:Estimated>
+      
+      
+      
+      
+      
+      
+      <ns0:IgnoreResourceCalendar>1</ns0:IgnoreResourceCalendar>
+      
+      
+      
+      
+      
+      
+      <ns0:HideBar>0</ns0:HideBar>
+      
+      
+      
+      
+      
+      
+      <ns0:Rollup>0</ns0:Rollup>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWS>0</ns0:BCWS>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWP>0</ns0:BCWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ACWP>0</ns0:ACWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualCost>0</ns0:ActualCost>
+      
+      
+      
+      
+      
+      
+      <ns0:Cost>0</ns0:Cost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCost>0</ns0:FixedCost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCostAccrual>3</ns0:FixedCostAccrual>
+      
+      
+      
+      
+      
+      
+      <ns0:FreeSlack>0</ns0:FreeSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:TotalSlack>0</ns0:TotalSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:Critical>0</ns0:Critical>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubproject>0</ns0:IsSubproject>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubprojectReadOnly>0</ns0:IsSubprojectReadOnly>
+      
+      
+      
+      
+      
+      
+      <ns0:ExternalTask>0</ns0:ExternalTask>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualDuration>PT0H0M0S</ns0:ActualDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:RemainingDuration>PT8H0M0S</ns0:RemainingDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:WBS>1.2</ns0:WBS>
+      
+      
+      <ns0:OutlineNumber>1.2</ns0:OutlineNumber>
+      
+    
+    </ns0:Task>
+    
+    
+    
+    
+    
+    
+    <ns0:Task>
+      
+      
+      
+      
+      
+      
+      <ns0:UID>4</ns0:UID>
+      
+      
+      
+      
+      
+      
+      <ns0:ID>4</ns0:ID>
+      
+      
+      
+      
+      
+      
+      <ns0:Name>Feature List</ns0:Name>
+      
+      
+      
+      
+      
+      
+      <ns0:Type>1</ns0:Type>
+      
+      
+      
+      
+      
+      
+      <ns0:IsNull>0</ns0:IsNull>
+      
+      
+      
+      
+      
+      
+      <ns0:CreateDate>2026-12-11T01:00:00</ns0:CreateDate>
+      
+      
+      
+      
+      
+      
+      <ns0:OutlineLevel>2</ns0:OutlineLevel>
+      
+      
+      
+      
+      
+      
+      <ns0:Priority>500</ns0:Priority>
+      
+      
+      
+      
+      
+      
+      <ns0:Start>2022-10-26T08:00:00</ns0:Start>
+      
+      
+      
+      
+      
+      
+      <ns0:Finish>2022-10-27T17:00:00</ns0:Finish>
+      
+      
+      
+      
+      
+      
+      <ns0:Duration>PT16H0M0S</ns0:Duration>
+      
+      
+      
+      
+      
+      
+      <ns0:DurationFormat>7</ns0:DurationFormat>
+      
+      
+      
+      
+      
+      
+      <ns0:Work>PT0H0M0S</ns0:Work>
+      
+      
+      
+      
+      
+      
+      <ns0:PercentComplete>0</ns0:PercentComplete>
+      
+      
+      
+      
+      
+      
+      <ns0:Summary>0</ns0:Summary>
+      
+      
+      
+      
+      
+      
+      <ns0:Milestone>0</ns0:Milestone>
+      
+      
+      
+      
+      
+      
+      <ns0:CalendarUID>1</ns0:CalendarUID>
+      
+      
+      
+      
+      
+      
+      <ns0:ConstraintType>0</ns0:ConstraintType>
+      
+      
+      
+      
+      
+      
+      <ns0:EffortDriven>0</ns0:EffortDriven>
+      
+      
+      
+      
+      
+      
+      <ns0:Recurring>0</ns0:Recurring>
+      
+      
+      
+      
+      
+      
+      <ns0:OverAllocated>0</ns0:OverAllocated>
+      
+      
+      
+      
+      
+      
+      <ns0:Estimated>0</ns0:Estimated>
+      
+      
+      
+      
+      
+      
+      <ns0:IgnoreResourceCalendar>1</ns0:IgnoreResourceCalendar>
+      
+      
+      
+      
+      
+      
+      <ns0:HideBar>0</ns0:HideBar>
+      
+      
+      
+      
+      
+      
+      <ns0:Rollup>0</ns0:Rollup>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWS>0</ns0:BCWS>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWP>0</ns0:BCWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ACWP>0</ns0:ACWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualCost>0</ns0:ActualCost>
+      
+      
+      
+      
+      
+      
+      <ns0:Cost>0</ns0:Cost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCost>0</ns0:FixedCost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCostAccrual>3</ns0:FixedCostAccrual>
+      
+      
+      
+      
+      
+      
+      <ns0:FreeSlack>0</ns0:FreeSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:TotalSlack>0</ns0:TotalSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:Critical>0</ns0:Critical>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubproject>0</ns0:IsSubproject>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubprojectReadOnly>0</ns0:IsSubprojectReadOnly>
+      
+      
+      
+      
+      
+      
+      <ns0:ExternalTask>0</ns0:ExternalTask>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualDuration>PT0H0M0S</ns0:ActualDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:RemainingDuration>PT16H0M0S</ns0:RemainingDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:WBS>1.3</ns0:WBS>
+      
+      
+      <ns0:OutlineNumber>1.3</ns0:OutlineNumber>
+      
+    
+    </ns0:Task>
+    
+    
+    
+    
+    
+    
+    <ns0:Task>
+      
+      
+      
+      
+      
+      
+      <ns0:UID>5</ns0:UID>
+      
+      
+      
+      
+      
+      
+      <ns0:ID>5</ns0:ID>
+      
+      
+      
+      
+      
+      
+      <ns0:Name>Cost Analysis</ns0:Name>
+      
+      
+      
+      
+      
+      
+      <ns0:Type>1</ns0:Type>
+      
+      
+      
+      
+      
+      
+      <ns0:IsNull>0</ns0:IsNull>
+      
+      
+      
+      
+      
+      
+      <ns0:CreateDate>2026-12-11T01:00:00</ns0:CreateDate>
+      
+      
+      
+      
+      
+      
+      <ns0:OutlineLevel>2</ns0:OutlineLevel>
+      
+      
+      
+      
+      
+      
+      <ns0:Priority>500</ns0:Priority>
+      
+      
+      
+      
+      
+      
+      <ns0:Start>2022-10-26T08:00:00</ns0:Start>
+      
+      
+      
+      
+      
+      
+      <ns0:Finish>2022-10-29T17:00:00</ns0:Finish>
+      
+      
+      
+      
+      
+      
+      <ns0:Duration>PT24H0M0S</ns0:Duration>
+      
+      
+      
+      
+      
+      
+      <ns0:DurationFormat>7</ns0:DurationFormat>
+      
+      
+      
+      
+      
+      
+      <ns0:Work>PT0H0M0S</ns0:Work>
+      
+      
+      
+      
+      
+      
+      <ns0:PercentComplete>0</ns0:PercentComplete>
+      
+      
+      
+      
+      
+      
+      <ns0:Summary>0</ns0:Summary>
+      
+      
+      
+      
+      
+      
+      <ns0:Milestone>0</ns0:Milestone>
+      
+      
+      
+      
+      
+      
+      <ns0:CalendarUID>1</ns0:CalendarUID>
+      
+      
+      
+      
+      
+      
+      <ns0:ConstraintType>0</ns0:ConstraintType>
+      
+      
+      
+      
+      
+      
+      <ns0:EffortDriven>0</ns0:EffortDriven>
+      
+      
+      
+      
+      
+      
+      <ns0:Recurring>0</ns0:Recurring>
+      
+      
+      
+      
+      
+      
+      <ns0:OverAllocated>0</ns0:OverAllocated>
+      
+      
+      
+      
+      
+      
+      <ns0:Estimated>0</ns0:Estimated>
+      
+      
+      
+      
+      
+      
+      <ns0:IgnoreResourceCalendar>1</ns0:IgnoreResourceCalendar>
+      
+      
+      
+      
+      
+      
+      <ns0:HideBar>0</ns0:HideBar>
+      
+      
+      
+      
+      
+      
+      <ns0:Rollup>0</ns0:Rollup>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWS>0</ns0:BCWS>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWP>0</ns0:BCWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ACWP>0</ns0:ACWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualCost>0</ns0:ActualCost>
+      
+      
+      
+      
+      
+      
+      <ns0:Cost>0</ns0:Cost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCost>0</ns0:FixedCost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCostAccrual>3</ns0:FixedCostAccrual>
+      
+      
+      
+      
+      
+      
+      <ns0:FreeSlack>0</ns0:FreeSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:TotalSlack>0</ns0:TotalSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:Critical>0</ns0:Critical>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubproject>0</ns0:IsSubproject>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubprojectReadOnly>0</ns0:IsSubprojectReadOnly>
+      
+      
+      
+      
+      
+      
+      <ns0:ExternalTask>0</ns0:ExternalTask>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualDuration>PT0H0M0S</ns0:ActualDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:RemainingDuration>PT24H0M0S</ns0:RemainingDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:WBS>1.4</ns0:WBS>
+      
+      
+      <ns0:OutlineNumber>1.4</ns0:OutlineNumber>
+      
+    
+    </ns0:Task>
+    
+    
+    
+    
+    
+    
+    <ns0:Task>
+      
+      
+      
+      
+      
+      
+      <ns0:UID>6</ns0:UID>
+      
+      
+      
+      
+      
+      
+      <ns0:ID>6</ns0:ID>
+      
+      
+      
+      
+      
+      
+      <ns0:Name>GUI Patterns List</ns0:Name>
+      
+      
+      
+      
+      
+      
+      <ns0:Type>1</ns0:Type>
+      
+      
+      
+      
+      
+      
+      <ns0:IsNull>0</ns0:IsNull>
+      
+      
+      
+      
+      
+      
+      <ns0:CreateDate>2026-12-11T01:00:00</ns0:CreateDate>
+      
+      
+      
+      
+      
+      
+      <ns0:OutlineLevel>2</ns0:OutlineLevel>
+      
+      
+      
+      
+      
+      
+      <ns0:Priority>500</ns0:Priority>
+      
+      
+      
+      
+      
+      
+      <ns0:Start>2022-10-26T08:00:00</ns0:Start>
+      
+      
+      
+      
+      
+      
+      <ns0:Finish>2022-10-31T17:00:00</ns0:Finish>
+      
+      
+      
+      
+      
+      
+      <ns0:Duration>PT32H0M0S</ns0:Duration>
+      
+      
+      
+      
+      
+      
+      <ns0:DurationFormat>7</ns0:DurationFormat>
+      
+      
+      
+      
+      
+      
+      <ns0:Work>PT0H0M0S</ns0:Work>
+      
+      
+      
+      
+      
+      
+      <ns0:PercentComplete>0</ns0:PercentComplete>
+      
+      
+      
+      
+      
+      
+      <ns0:Summary>0</ns0:Summary>
+      
+      
+      
+      
+      
+      
+      <ns0:Milestone>0</ns0:Milestone>
+      
+      
+      
+      
+      
+      
+      <ns0:CalendarUID>1</ns0:CalendarUID>
+      
+      
+      
+      
+      
+      
+      <ns0:ConstraintType>0</ns0:ConstraintType>
+      
+      
+      
+      
+      
+      
+      <ns0:EffortDriven>0</ns0:EffortDriven>
+      
+      
+      
+      
+      
+      
+      <ns0:Recurring>0</ns0:Recurring>
+      
+      
+      
+      
+      
+      
+      <ns0:OverAllocated>0</ns0:OverAllocated>
+      
+      
+      
+      
+      
+      
+      <ns0:Estimated>0</ns0:Estimated>
+      
+      
+      
+      
+      
+      
+      <ns0:IgnoreResourceCalendar>1</ns0:IgnoreResourceCalendar>
+      
+      
+      
+      
+      
+      
+      <ns0:HideBar>0</ns0:HideBar>
+      
+      
+      
+      
+      
+      
+      <ns0:Rollup>0</ns0:Rollup>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWS>0</ns0:BCWS>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWP>0</ns0:BCWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ACWP>0</ns0:ACWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualCost>0</ns0:ActualCost>
+      
+      
+      
+      
+      
+      
+      <ns0:Cost>0</ns0:Cost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCost>0</ns0:FixedCost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCostAccrual>3</ns0:FixedCostAccrual>
+      
+      
+      
+      
+      
+      
+      <ns0:FreeSlack>0</ns0:FreeSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:TotalSlack>0</ns0:TotalSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:Critical>0</ns0:Critical>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubproject>0</ns0:IsSubproject>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubprojectReadOnly>0</ns0:IsSubprojectReadOnly>
+      
+      
+      
+      
+      
+      
+      <ns0:ExternalTask>0</ns0:ExternalTask>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualDuration>PT0H0M0S</ns0:ActualDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:RemainingDuration>PT32H0M0S</ns0:RemainingDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:WBS>1.5</ns0:WBS>
+      
+      
+      <ns0:OutlineNumber>1.5</ns0:OutlineNumber>
+      
+    
+    </ns0:Task>
+    
+    
+    
+    
+    
+    
+    <ns0:Task>
+      
+      
+      
+      
+      
+      
+      <ns0:UID>7</ns0:UID>
+      
+      
+      
+      
+      
+      
+      <ns0:ID>7</ns0:ID>
+      
+      
+      
+      
+      
+      
+      <ns0:Name>Design</ns0:Name>
+      
+      
+      
+      
+      
+      
+      <ns0:Type>1</ns0:Type>
+      
+      
+      
+      
+      
+      
+      <ns0:IsNull>0</ns0:IsNull>
+      
+      
+      
+      
+      
+      
+      <ns0:CreateDate>2026-12-11T01:00:00</ns0:CreateDate>
+      
+      
+      
+      
+      
+      
+      <ns0:OutlineLevel>1</ns0:OutlineLevel>
+      
+      
+      
+      
+      
+      
+      <ns0:Priority>500</ns0:Priority>
+      
+      
+      
+      
+      
+      
+      <ns0:Start>2022-10-28T08:00:00</ns0:Start>
+      
+      
+      
+      
+      
+      
+      <ns0:Finish>2022-12-03T17:00:00</ns0:Finish>
+      
+      
+      
+      
+      
+      
+      <ns0:Duration>PT216H0M0S</ns0:Duration>
+      
+      
+      
+      
+      
+      
+      <ns0:DurationFormat>7</ns0:DurationFormat>
+      
+      
+      
+      
+      
+      
+      <ns0:Work>PT0H0M0S</ns0:Work>
+      
+      
+      
+      
+      
+      
+      <ns0:PercentComplete>0</ns0:PercentComplete>
+      
+      
+      
+      
+      
+      
+      <ns0:Summary>1</ns0:Summary>
+      
+      
+      
+      
+      
+      
+      <ns0:Milestone>0</ns0:Milestone>
+      
+      
+      
+      
+      
+      
+      <ns0:CalendarUID>1</ns0:CalendarUID>
+      
+      
+      
+      
+      
+      
+      <ns0:ConstraintType>0</ns0:ConstraintType>
+      
+      
+      
+      
+      
+      
+      <ns0:EffortDriven>0</ns0:EffortDriven>
+      
+      
+      
+      
+      
+      
+      <ns0:Recurring>0</ns0:Recurring>
+      
+      
+      
+      
+      
+      
+      <ns0:OverAllocated>0</ns0:OverAllocated>
+      
+      
+      
+      
+      
+      
+      <ns0:Estimated>0</ns0:Estimated>
+      
+      
+      
+      
+      
+      
+      <ns0:IgnoreResourceCalendar>1</ns0:IgnoreResourceCalendar>
+      
+      
+      
+      
+      
+      
+      <ns0:HideBar>0</ns0:HideBar>
+      
+      
+      
+      
+      
+      
+      <ns0:Rollup>0</ns0:Rollup>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWS>0</ns0:BCWS>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWP>0</ns0:BCWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ACWP>0</ns0:ACWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualCost>0</ns0:ActualCost>
+      
+      
+      
+      
+      
+      
+      <ns0:Cost>0</ns0:Cost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCost>0</ns0:FixedCost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCostAccrual>3</ns0:FixedCostAccrual>
+      
+      
+      
+      
+      
+      
+      <ns0:FreeSlack>0</ns0:FreeSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:TotalSlack>0</ns0:TotalSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:Critical>0</ns0:Critical>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubproject>0</ns0:IsSubproject>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubprojectReadOnly>0</ns0:IsSubprojectReadOnly>
+      
+      
+      
+      
+      
+      
+      <ns0:ExternalTask>0</ns0:ExternalTask>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualDuration>PT0H0M0S</ns0:ActualDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:RemainingDuration>PT216H0M0S</ns0:RemainingDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:WBS>2</ns0:WBS>
+      
+      
+      <ns0:OutlineNumber>2</ns0:OutlineNumber>
+      
+    
+    </ns0:Task>
+    
+    
+    
+    
+    
+    
+    <ns0:Task>
+      
+      
+      
+      
+      
+      
+      <ns0:UID>8</ns0:UID>
+      
+      
+      
+      
+      
+      
+      <ns0:ID>8</ns0:ID>
+      
+      
+      
+      
+      
+      
+      <ns0:Name>Feature Prioritization</ns0:Name>
+      
+      
+      
+      
+      
+      
+      <ns0:Type>1</ns0:Type>
+      
+      
+      
+      
+      
+      
+      <ns0:IsNull>0</ns0:IsNull>
+      
+      
+      
+      
+      
+      
+      <ns0:CreateDate>2026-12-11T01:00:00</ns0:CreateDate>
+      
+      
+      
+      
+      
+      
+      <ns0:OutlineLevel>2</ns0:OutlineLevel>
+      
+      
+      
+      
+      
+      
+      <ns0:Priority>500</ns0:Priority>
+      
+      
+      
+      
+      
+      
+      <ns0:Start>2022-10-28T08:00:00</ns0:Start>
+      
+      
+      
+      
+      
+      
+      <ns0:Finish>2022-10-31T17:00:00</ns0:Finish>
+      
+      
+      
+      
+      
+      
+      <ns0:Duration>PT16H0M0S</ns0:Duration>
+      
+      
+      
+      
+      
+      
+      <ns0:DurationFormat>7</ns0:DurationFormat>
+      
+      
+      
+      
+      
+      
+      <ns0:Work>PT0H0M0S</ns0:Work>
+      
+      
+      
+      
+      
+      
+      <ns0:PercentComplete>0</ns0:PercentComplete>
+      
+      
+      
+      
+      
+      
+      <ns0:Summary>0</ns0:Summary>
+      
+      
+      
+      
+      
+      
+      <ns0:Milestone>0</ns0:Milestone>
+      
+      
+      
+      
+      
+      
+      <ns0:CalendarUID>1</ns0:CalendarUID>
+      
+      
+      
+      
+      
+      
+      <ns0:ConstraintType>0</ns0:ConstraintType>
+      
+      
+      
+      
+      
+      
+      <ns0:EffortDriven>0</ns0:EffortDriven>
+      
+      
+      
+      
+      
+      
+      <ns0:Recurring>0</ns0:Recurring>
+      
+      
+      
+      
+      
+      
+      <ns0:OverAllocated>0</ns0:OverAllocated>
+      
+      
+      
+      
+      
+      
+      <ns0:Estimated>0</ns0:Estimated>
+      
+      
+      
+      
+      
+      
+      <ns0:IgnoreResourceCalendar>1</ns0:IgnoreResourceCalendar>
+      
+      
+      
+      
+      
+      
+      <ns0:HideBar>0</ns0:HideBar>
+      
+      
+      
+      
+      
+      
+      <ns0:Rollup>0</ns0:Rollup>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWS>0</ns0:BCWS>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWP>0</ns0:BCWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ACWP>0</ns0:ACWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualCost>0</ns0:ActualCost>
+      
+      
+      
+      
+      
+      
+      <ns0:Cost>0</ns0:Cost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCost>0</ns0:FixedCost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCostAccrual>3</ns0:FixedCostAccrual>
+      
+      
+      
+      
+      
+      
+      <ns0:FreeSlack>0</ns0:FreeSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:TotalSlack>0</ns0:TotalSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:Critical>0</ns0:Critical>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubproject>0</ns0:IsSubproject>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubprojectReadOnly>0</ns0:IsSubprojectReadOnly>
+      
+      
+      
+      
+      
+      
+      <ns0:ExternalTask>0</ns0:ExternalTask>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualDuration>PT0H0M0S</ns0:ActualDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:RemainingDuration>PT16H0M0S</ns0:RemainingDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:WBS>2.1</ns0:WBS>
+      
+      
+      <ns0:OutlineNumber>2.1</ns0:OutlineNumber>
+      
+    
+    </ns0:Task>
+    
+    
+    
+    
+    
+    
+    <ns0:Task>
+      
+      
+      
+      
+      
+      
+      <ns0:UID>9</ns0:UID>
+      
+      
+      
+      
+      
+      
+      <ns0:ID>9</ns0:ID>
+      
+      
+      
+      
+      
+      
+      <ns0:Name>Architecture Definition</ns0:Name>
+      
+      
+      
+      
+      
+      
+      <ns0:Type>1</ns0:Type>
+      
+      
+      
+      
+      
+      
+      <ns0:IsNull>0</ns0:IsNull>
+      
+      
+      
+      
+      
+      
+      <ns0:CreateDate>2026-12-11T01:00:00</ns0:CreateDate>
+      
+      
+      
+      
+      
+      
+      <ns0:OutlineLevel>2</ns0:OutlineLevel>
+      
+      
+      
+      
+      
+      
+      <ns0:Priority>500</ns0:Priority>
+      
+      
+      
+      
+      
+      
+      <ns0:Start>2022-10-28T08:00:00</ns0:Start>
+      
+      
+      
+      
+      
+      
+      <ns0:Finish>2022-11-04T17:00:00</ns0:Finish>
+      
+      
+      
+      
+      
+      
+      <ns0:Duration>PT48H0M0S</ns0:Duration>
+      
+      
+      
+      
+      
+      
+      <ns0:DurationFormat>7</ns0:DurationFormat>
+      
+      
+      
+      
+      
+      
+      <ns0:Work>PT0H0M0S</ns0:Work>
+      
+      
+      
+      
+      
+      
+      <ns0:PercentComplete>0</ns0:PercentComplete>
+      
+      
+      
+      
+      
+      
+      <ns0:Summary>0</ns0:Summary>
+      
+      
+      
+      
+      
+      
+      <ns0:Milestone>0</ns0:Milestone>
+      
+      
+      
+      
+      
+      
+      <ns0:CalendarUID>1</ns0:CalendarUID>
+      
+      
+      
+      
+      
+      
+      <ns0:ConstraintType>0</ns0:ConstraintType>
+      
+      
+      
+      
+      
+      
+      <ns0:EffortDriven>0</ns0:EffortDriven>
+      
+      
+      
+      
+      
+      
+      <ns0:Recurring>0</ns0:Recurring>
+      
+      
+      
+      
+      
+      
+      <ns0:OverAllocated>0</ns0:OverAllocated>
+      
+      
+      
+      
+      
+      
+      <ns0:Estimated>0</ns0:Estimated>
+      
+      
+      
+      
+      
+      
+      <ns0:IgnoreResourceCalendar>1</ns0:IgnoreResourceCalendar>
+      
+      
+      
+      
+      
+      
+      <ns0:HideBar>0</ns0:HideBar>
+      
+      
+      
+      
+      
+      
+      <ns0:Rollup>0</ns0:Rollup>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWS>0</ns0:BCWS>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWP>0</ns0:BCWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ACWP>0</ns0:ACWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualCost>0</ns0:ActualCost>
+      
+      
+      
+      
+      
+      
+      <ns0:Cost>0</ns0:Cost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCost>0</ns0:FixedCost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCostAccrual>3</ns0:FixedCostAccrual>
+      
+      
+      
+      
+      
+      
+      <ns0:FreeSlack>0</ns0:FreeSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:TotalSlack>0</ns0:TotalSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:Critical>0</ns0:Critical>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubproject>0</ns0:IsSubproject>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubprojectReadOnly>0</ns0:IsSubprojectReadOnly>
+      
+      
+      
+      
+      
+      
+      <ns0:ExternalTask>0</ns0:ExternalTask>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualDuration>PT0H0M0S</ns0:ActualDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:RemainingDuration>PT48H0M0S</ns0:RemainingDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:WBS>2.2</ns0:WBS>
+      
+      
+      <ns0:OutlineNumber>2.2</ns0:OutlineNumber>
+      
+    
+    </ns0:Task>
+    
+    
+    
+    
+    
+    
+    <ns0:Task>
+      
+      
+      
+      
+      
+      
+      <ns0:UID>10</ns0:UID>
+      
+      
+      
+      
+      
+      
+      <ns0:ID>10</ns0:ID>
+      
+      
+      
+      
+      
+      
+      <ns0:Name>Specification Development</ns0:Name>
+      
+      
+      
+      
+      
+      
+      <ns0:Type>1</ns0:Type>
+      
+      
+      
+      
+      
+      
+      <ns0:IsNull>0</ns0:IsNull>
+      
+      
+      
+      
+      
+      
+      <ns0:CreateDate>2026-12-11T01:00:00</ns0:CreateDate>
+      
+      
+      
+      
+      
+      
+      <ns0:OutlineLevel>2</ns0:OutlineLevel>
+      
+      
+      
+      
+      
+      
+      <ns0:Priority>500</ns0:Priority>
+      
+      
+      
+      
+      
+      
+      <ns0:Start>2022-10-28T08:00:00</ns0:Start>
+      
+      
+      
+      
+      
+      
+      <ns0:Finish>2022-11-07T17:00:00</ns0:Finish>
+      
+      
+      
+      
+      
+      
+      <ns0:Duration>PT64H0M0S</ns0:Duration>
+      
+      
+      
+      
+      
+      
+      <ns0:DurationFormat>7</ns0:DurationFormat>
+      
+      
+      
+      
+      
+      
+      <ns0:Work>PT0H0M0S</ns0:Work>
+      
+      
+      
+      
+      
+      
+      <ns0:PercentComplete>0</ns0:PercentComplete>
+      
+      
+      
+      
+      
+      
+      <ns0:Summary>0</ns0:Summary>
+      
+      
+      
+      
+      
+      
+      <ns0:Milestone>0</ns0:Milestone>
+      
+      
+      
+      
+      
+      
+      <ns0:CalendarUID>1</ns0:CalendarUID>
+      
+      
+      
+      
+      
+      
+      <ns0:ConstraintType>0</ns0:ConstraintType>
+      
+      
+      
+      
+      
+      
+      <ns0:EffortDriven>0</ns0:EffortDriven>
+      
+      
+      
+      
+      
+      
+      <ns0:Recurring>0</ns0:Recurring>
+      
+      
+      
+      
+      
+      
+      <ns0:OverAllocated>0</ns0:OverAllocated>
+      
+      
+      
+      
+      
+      
+      <ns0:Estimated>0</ns0:Estimated>
+      
+      
+      
+      
+      
+      
+      <ns0:IgnoreResourceCalendar>1</ns0:IgnoreResourceCalendar>
+      
+      
+      
+      
+      
+      
+      <ns0:HideBar>0</ns0:HideBar>
+      
+      
+      
+      
+      
+      
+      <ns0:Rollup>0</ns0:Rollup>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWS>0</ns0:BCWS>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWP>0</ns0:BCWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ACWP>0</ns0:ACWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualCost>0</ns0:ActualCost>
+      
+      
+      
+      
+      
+      
+      <ns0:Cost>0</ns0:Cost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCost>0</ns0:FixedCost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCostAccrual>3</ns0:FixedCostAccrual>
+      
+      
+      
+      
+      
+      
+      <ns0:FreeSlack>0</ns0:FreeSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:TotalSlack>0</ns0:TotalSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:Critical>0</ns0:Critical>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubproject>0</ns0:IsSubproject>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubprojectReadOnly>0</ns0:IsSubprojectReadOnly>
+      
+      
+      
+      
+      
+      
+      <ns0:ExternalTask>0</ns0:ExternalTask>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualDuration>PT0H0M0S</ns0:ActualDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:RemainingDuration>PT64H0M0S</ns0:RemainingDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:WBS>2.3</ns0:WBS>
+      
+      
+      <ns0:OutlineNumber>2.3</ns0:OutlineNumber>
+      
+    
+    </ns0:Task>
+    
+    
+    
+    
+    
+    
+    <ns0:Task>
+      
+      
+      
+      
+      
+      
+      <ns0:UID>11</ns0:UID>
+      
+      
+      
+      
+      
+      
+      <ns0:ID>11</ns0:ID>
+      
+      
+      
+      
+      
+      
+      <ns0:Name>GUI design</ns0:Name>
+      
+      
+      
+      
+      
+      
+      <ns0:Type>1</ns0:Type>
+      
+      
+      
+      
+      
+      
+      <ns0:IsNull>0</ns0:IsNull>
+      
+      
+      
+      
+      
+      
+      <ns0:CreateDate>2026-12-11T01:00:00</ns0:CreateDate>
+      
+      
+      
+      
+      
+      
+      <ns0:OutlineLevel>2</ns0:OutlineLevel>
+      
+      
+      
+      
+      
+      
+      <ns0:Priority>500</ns0:Priority>
+      
+      
+      
+      
+      
+      
+      <ns0:Start>2022-10-28T08:00:00</ns0:Start>
+      
+      
+      
+      
+      
+      
+      <ns0:Finish>2022-11-11T17:00:00</ns0:Finish>
+      
+      
+      
+      
+      
+      
+      <ns0:Duration>PT80H0M0S</ns0:Duration>
+      
+      
+      
+      
+      
+      
+      <ns0:DurationFormat>7</ns0:DurationFormat>
+      
+      
+      
+      
+      
+      
+      <ns0:Work>PT0H0M0S</ns0:Work>
+      
+      
+      
+      
+      
+      
+      <ns0:PercentComplete>0</ns0:PercentComplete>
+      
+      
+      
+      
+      
+      
+      <ns0:Summary>0</ns0:Summary>
+      
+      
+      
+      
+      
+      
+      <ns0:Milestone>0</ns0:Milestone>
+      
+      
+      
+      
+      
+      
+      <ns0:CalendarUID>1</ns0:CalendarUID>
+      
+      
+      
+      
+      
+      
+      <ns0:ConstraintType>0</ns0:ConstraintType>
+      
+      
+      
+      
+      
+      
+      <ns0:EffortDriven>0</ns0:EffortDriven>
+      
+      
+      
+      
+      
+      
+      <ns0:Recurring>0</ns0:Recurring>
+      
+      
+      
+      
+      
+      
+      <ns0:OverAllocated>0</ns0:OverAllocated>
+      
+      
+      
+      
+      
+      
+      <ns0:Estimated>0</ns0:Estimated>
+      
+      
+      
+      
+      
+      
+      <ns0:IgnoreResourceCalendar>1</ns0:IgnoreResourceCalendar>
+      
+      
+      
+      
+      
+      
+      <ns0:HideBar>0</ns0:HideBar>
+      
+      
+      
+      
+      
+      
+      <ns0:Rollup>0</ns0:Rollup>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWS>0</ns0:BCWS>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWP>0</ns0:BCWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ACWP>0</ns0:ACWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualCost>0</ns0:ActualCost>
+      
+      
+      
+      
+      
+      
+      <ns0:Cost>0</ns0:Cost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCost>0</ns0:FixedCost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCostAccrual>3</ns0:FixedCostAccrual>
+      
+      
+      
+      
+      
+      
+      <ns0:FreeSlack>0</ns0:FreeSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:TotalSlack>0</ns0:TotalSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:Critical>0</ns0:Critical>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubproject>0</ns0:IsSubproject>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubprojectReadOnly>0</ns0:IsSubprojectReadOnly>
+      
+      
+      
+      
+      
+      
+      <ns0:ExternalTask>0</ns0:ExternalTask>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualDuration>PT0H0M0S</ns0:ActualDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:RemainingDuration>PT80H0M0S</ns0:RemainingDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:WBS>2.4</ns0:WBS>
+      
+      
+      <ns0:OutlineNumber>2.4</ns0:OutlineNumber>
+      
+    
+    </ns0:Task>
+    
+    
+    
+    
+    
+    
+    <ns0:Task>
+      
+      
+      
+      
+      
+      
+      <ns0:UID>12</ns0:UID>
+      
+      
+      
+      
+      
+      
+      <ns0:ID>12</ns0:ID>
+      
+      
+      
+      
+      
+      
+      <ns0:Name>Implementation</ns0:Name>
+      
+      
+      
+      
+      
+      
+      <ns0:Type>1</ns0:Type>
+      
+      
+      
+      
+      
+      
+      <ns0:IsNull>0</ns0:IsNull>
+      
+      
+      
+      
+      
+      
+      <ns0:CreateDate>2026-12-11T01:00:00</ns0:CreateDate>
+      
+      
+      
+      
+      
+      
+      <ns0:OutlineLevel>1</ns0:OutlineLevel>
+      
+      
+      
+      
+      
+      
+      <ns0:Priority>500</ns0:Priority>
+      
+      
+      
+      
+      
+      
+      <ns0:Start>2022-10-30T08:00:00</ns0:Start>
+      
+      
+      
+      
+      
+      
+      <ns0:Finish>2023-01-03T17:00:00</ns0:Finish>
+      
+      
+      
+      
+      
+      
+      <ns0:Duration>PT200H0M0S</ns0:Duration>
+      
+      
+      
+      
+      
+      
+      <ns0:DurationFormat>7</ns0:DurationFormat>
+      
+      
+      
+      
+      
+      
+      <ns0:Work>PT0H0M0S</ns0:Work>
+      
+      
+      
+      
+      
+      
+      <ns0:PercentComplete>0</ns0:PercentComplete>
+      
+      
+      
+      
+      
+      
+      <ns0:Summary>1</ns0:Summary>
+      
+      
+      
+      
+      
+      
+      <ns0:Milestone>0</ns0:Milestone>
+      
+      
+      
+      
+      
+      
+      <ns0:CalendarUID>1</ns0:CalendarUID>
+      
+      
+      
+      
+      
+      
+      <ns0:ConstraintType>0</ns0:ConstraintType>
+      
+      
+      
+      
+      
+      
+      <ns0:EffortDriven>0</ns0:EffortDriven>
+      
+      
+      
+      
+      
+      
+      <ns0:Recurring>0</ns0:Recurring>
+      
+      
+      
+      
+      
+      
+      <ns0:OverAllocated>0</ns0:OverAllocated>
+      
+      
+      
+      
+      
+      
+      <ns0:Estimated>0</ns0:Estimated>
+      
+      
+      
+      
+      
+      
+      <ns0:IgnoreResourceCalendar>1</ns0:IgnoreResourceCalendar>
+      
+      
+      
+      
+      
+      
+      <ns0:HideBar>0</ns0:HideBar>
+      
+      
+      
+      
+      
+      
+      <ns0:Rollup>0</ns0:Rollup>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWS>0</ns0:BCWS>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWP>0</ns0:BCWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ACWP>0</ns0:ACWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualCost>0</ns0:ActualCost>
+      
+      
+      
+      
+      
+      
+      <ns0:Cost>0</ns0:Cost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCost>0</ns0:FixedCost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCostAccrual>3</ns0:FixedCostAccrual>
+      
+      
+      
+      
+      
+      
+      <ns0:FreeSlack>0</ns0:FreeSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:TotalSlack>0</ns0:TotalSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:Critical>0</ns0:Critical>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubproject>0</ns0:IsSubproject>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubprojectReadOnly>0</ns0:IsSubprojectReadOnly>
+      
+      
+      
+      
+      
+      
+      <ns0:ExternalTask>0</ns0:ExternalTask>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualDuration>PT0H0M0S</ns0:ActualDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:RemainingDuration>PT200H0M0S</ns0:RemainingDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:WBS>3</ns0:WBS>
+      
+      
+      <ns0:OutlineNumber>3</ns0:OutlineNumber>
+      
+    
+    </ns0:Task>
+    
+    
+    
+    
+    
+    
+    <ns0:Task>
+      
+      
+      
+      
+      
+      
+      <ns0:UID>13</ns0:UID>
+      
+      
+      
+      
+      
+      
+      <ns0:ID>13</ns0:ID>
+      
+      
+      
+      
+      
+      
+      <ns0:Name>Coding module 1</ns0:Name>
+      
+      
+      
+      
+      
+      
+      <ns0:Type>1</ns0:Type>
+      
+      
+      
+      
+      
+      
+      <ns0:IsNull>0</ns0:IsNull>
+      
+      
+      
+      
+      
+      
+      <ns0:CreateDate>2026-12-11T01:00:00</ns0:CreateDate>
+      
+      
+      
+      
+      
+      
+      <ns0:OutlineLevel>2</ns0:OutlineLevel>
+      
+      
+      
+      
+      
+      
+      <ns0:Priority>500</ns0:Priority>
+      
+      
+      
+      
+      
+      
+      <ns0:Start>2022-10-30T08:00:00</ns0:Start>
+      
+      
+      
+      
+      
+      
+      <ns0:Finish>2022-11-20T17:00:00</ns0:Finish>
+      
+      
+      
+      
+      
+      
+      <ns0:Duration>PT120H0M0S</ns0:Duration>
+      
+      
+      
+      
+      
+      
+      <ns0:DurationFormat>7</ns0:DurationFormat>
+      
+      
+      
+      
+      
+      
+      <ns0:Work>PT0H0M0S</ns0:Work>
+      
+      
+      
+      
+      
+      
+      <ns0:PercentComplete>0</ns0:PercentComplete>
+      
+      
+      
+      
+      
+      
+      <ns0:Summary>0</ns0:Summary>
+      
+      
+      
+      
+      
+      
+      <ns0:Milestone>0</ns0:Milestone>
+      
+      
+      
+      
+      
+      
+      <ns0:CalendarUID>1</ns0:CalendarUID>
+      
+      
+      
+      
+      
+      
+      <ns0:ConstraintType>0</ns0:ConstraintType>
+      
+      
+      
+      
+      
+      
+      <ns0:EffortDriven>0</ns0:EffortDriven>
+      
+      
+      
+      
+      
+      
+      <ns0:Recurring>0</ns0:Recurring>
+      
+      
+      
+      
+      
+      
+      <ns0:OverAllocated>0</ns0:OverAllocated>
+      
+      
+      
+      
+      
+      
+      <ns0:Estimated>0</ns0:Estimated>
+      
+      
+      
+      
+      
+      
+      <ns0:IgnoreResourceCalendar>1</ns0:IgnoreResourceCalendar>
+      
+      
+      
+      
+      
+      
+      <ns0:HideBar>0</ns0:HideBar>
+      
+      
+      
+      
+      
+      
+      <ns0:Rollup>0</ns0:Rollup>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWS>0</ns0:BCWS>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWP>0</ns0:BCWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ACWP>0</ns0:ACWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualCost>0</ns0:ActualCost>
+      
+      
+      
+      
+      
+      
+      <ns0:Cost>0</ns0:Cost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCost>0</ns0:FixedCost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCostAccrual>3</ns0:FixedCostAccrual>
+      
+      
+      
+      
+      
+      
+      <ns0:FreeSlack>0</ns0:FreeSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:TotalSlack>0</ns0:TotalSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:Critical>0</ns0:Critical>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubproject>0</ns0:IsSubproject>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubprojectReadOnly>0</ns0:IsSubprojectReadOnly>
+      
+      
+      
+      
+      
+      
+      <ns0:ExternalTask>0</ns0:ExternalTask>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualDuration>PT0H0M0S</ns0:ActualDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:RemainingDuration>PT120H0M0S</ns0:RemainingDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:WBS>3.1</ns0:WBS>
+      
+      
+      <ns0:OutlineNumber>3.1</ns0:OutlineNumber>
+      
+    
+    </ns0:Task>
+    
+    
+    
+    
+    
+    
+    <ns0:Task>
+      
+      
+      
+      
+      
+      
+      <ns0:UID>14</ns0:UID>
+      
+      
+      
+      
+      
+      
+      <ns0:ID>14</ns0:ID>
+      
+      
+      
+      
+      
+      
+      <ns0:Name>Coding module 2</ns0:Name>
+      
+      
+      
+      
+      
+      
+      <ns0:Type>1</ns0:Type>
+      
+      
+      
+      
+      
+      
+      <ns0:IsNull>0</ns0:IsNull>
+      
+      
+      
+      
+      
+      
+      <ns0:CreateDate>2026-12-11T01:00:00</ns0:CreateDate>
+      
+      
+      
+      
+      
+      
+      <ns0:OutlineLevel>2</ns0:OutlineLevel>
+      
+      
+      
+      
+      
+      
+      <ns0:Priority>500</ns0:Priority>
+      
+      
+      
+      
+      
+      
+      <ns0:Start>2022-10-30T08:00:00</ns0:Start>
+      
+      
+      
+      
+      
+      
+      <ns0:Finish>2023-01-03T17:00:00</ns0:Finish>
+      
+      
+      
+      
+      
+      
+      <ns0:Duration>PT280H0M0S</ns0:Duration>
+      
+      
+      
+      
+      
+      
+      <ns0:DurationFormat>7</ns0:DurationFormat>
+      
+      
+      
+      
+      
+      
+      <ns0:Work>PT0H0M0S</ns0:Work>
+      
+      
+      
+      
+      
+      
+      <ns0:PercentComplete>0</ns0:PercentComplete>
+      
+      
+      
+      
+      
+      
+      <ns0:Summary>0</ns0:Summary>
+      
+      
+      
+      
+      
+      
+      <ns0:Milestone>0</ns0:Milestone>
+      
+      
+      
+      
+      
+      
+      <ns0:CalendarUID>1</ns0:CalendarUID>
+      
+      
+      
+      
+      
+      
+      <ns0:ConstraintType>0</ns0:ConstraintType>
+      
+      
+      
+      
+      
+      
+      <ns0:EffortDriven>0</ns0:EffortDriven>
+      
+      
+      
+      
+      
+      
+      <ns0:Recurring>0</ns0:Recurring>
+      
+      
+      
+      
+      
+      
+      <ns0:OverAllocated>0</ns0:OverAllocated>
+      
+      
+      
+      
+      
+      
+      <ns0:Estimated>0</ns0:Estimated>
+      
+      
+      
+      
+      
+      
+      <ns0:IgnoreResourceCalendar>1</ns0:IgnoreResourceCalendar>
+      
+      
+      
+      
+      
+      
+      <ns0:HideBar>0</ns0:HideBar>
+      
+      
+      
+      
+      
+      
+      <ns0:Rollup>0</ns0:Rollup>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWS>0</ns0:BCWS>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWP>0</ns0:BCWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ACWP>0</ns0:ACWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualCost>0</ns0:ActualCost>
+      
+      
+      
+      
+      
+      
+      <ns0:Cost>0</ns0:Cost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCost>0</ns0:FixedCost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCostAccrual>3</ns0:FixedCostAccrual>
+      
+      
+      
+      
+      
+      
+      <ns0:FreeSlack>0</ns0:FreeSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:TotalSlack>0</ns0:TotalSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:Critical>0</ns0:Critical>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubproject>0</ns0:IsSubproject>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubprojectReadOnly>0</ns0:IsSubprojectReadOnly>
+      
+      
+      
+      
+      
+      
+      <ns0:ExternalTask>0</ns0:ExternalTask>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualDuration>PT0H0M0S</ns0:ActualDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:RemainingDuration>PT280H0M0S</ns0:RemainingDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:WBS>3.2</ns0:WBS>
+      
+      
+      <ns0:OutlineNumber>3.2</ns0:OutlineNumber>
+      
+    
+    </ns0:Task>
+    
+    
+    
+    
+    
+    
+    <ns0:Task>
+      
+      
+      
+      
+      
+      
+      <ns0:UID>15</ns0:UID>
+      
+      
+      
+      
+      
+      
+      <ns0:ID>15</ns0:ID>
+      
+      
+      
+      
+      
+      
+      <ns0:Name>Coding module 3</ns0:Name>
+      
+      
+      
+      
+      
+      
+      <ns0:Type>1</ns0:Type>
+      
+      
+      
+      
+      
+      
+      <ns0:IsNull>0</ns0:IsNull>
+      
+      
+      
+      
+      
+      
+      <ns0:CreateDate>2026-12-11T01:00:00</ns0:CreateDate>
+      
+      
+      
+      
+      
+      
+      <ns0:OutlineLevel>2</ns0:OutlineLevel>
+      
+      
+      
+      
+      
+      
+      <ns0:Priority>500</ns0:Priority>
+      
+      
+      
+      
+      
+      
+      <ns0:Start>2022-10-30T08:00:00</ns0:Start>
+      
+      
+      
+      
+      
+      
+      <ns0:Finish>2022-12-12T17:00:00</ns0:Finish>
+      
+      
+      
+      
+      
+      
+      <ns0:Duration>PT160H0M0S</ns0:Duration>
+      
+      
+      
+      
+      
+      
+      <ns0:DurationFormat>7</ns0:DurationFormat>
+      
+      
+      
+      
+      
+      
+      <ns0:Work>PT0H0M0S</ns0:Work>
+      
+      
+      
+      
+      
+      
+      <ns0:PercentComplete>0</ns0:PercentComplete>
+      
+      
+      
+      
+      
+      
+      <ns0:Summary>0</ns0:Summary>
+      
+      
+      
+      
+      
+      
+      <ns0:Milestone>0</ns0:Milestone>
+      
+      
+      
+      
+      
+      
+      <ns0:CalendarUID>1</ns0:CalendarUID>
+      
+      
+      
+      
+      
+      
+      <ns0:ConstraintType>0</ns0:ConstraintType>
+      
+      
+      
+      
+      
+      
+      <ns0:EffortDriven>0</ns0:EffortDriven>
+      
+      
+      
+      
+      
+      
+      <ns0:Recurring>0</ns0:Recurring>
+      
+      
+      
+      
+      
+      
+      <ns0:OverAllocated>0</ns0:OverAllocated>
+      
+      
+      
+      
+      
+      
+      <ns0:Estimated>0</ns0:Estimated>
+      
+      
+      
+      
+      
+      
+      <ns0:IgnoreResourceCalendar>1</ns0:IgnoreResourceCalendar>
+      
+      
+      
+      
+      
+      
+      <ns0:HideBar>0</ns0:HideBar>
+      
+      
+      
+      
+      
+      
+      <ns0:Rollup>0</ns0:Rollup>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWS>0</ns0:BCWS>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWP>0</ns0:BCWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ACWP>0</ns0:ACWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualCost>0</ns0:ActualCost>
+      
+      
+      
+      
+      
+      
+      <ns0:Cost>0</ns0:Cost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCost>0</ns0:FixedCost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCostAccrual>3</ns0:FixedCostAccrual>
+      
+      
+      
+      
+      
+      
+      <ns0:FreeSlack>0</ns0:FreeSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:TotalSlack>0</ns0:TotalSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:Critical>0</ns0:Critical>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubproject>0</ns0:IsSubproject>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubprojectReadOnly>0</ns0:IsSubprojectReadOnly>
+      
+      
+      
+      
+      
+      
+      <ns0:ExternalTask>0</ns0:ExternalTask>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualDuration>PT0H0M0S</ns0:ActualDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:RemainingDuration>PT160H0M0S</ns0:RemainingDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:WBS>3.3</ns0:WBS>
+      
+      
+      <ns0:OutlineNumber>3.3</ns0:OutlineNumber>
+      
+    
+    </ns0:Task>
+    
+    
+    
+    
+    
+    
+    <ns0:Task>
+      
+      
+      
+      
+      
+      
+      <ns0:UID>16</ns0:UID>
+      
+      
+      
+      
+      
+      
+      <ns0:ID>16</ns0:ID>
+      
+      
+      
+      
+      
+      
+      <ns0:Name>Coding Gui</ns0:Name>
+      
+      
+      
+      
+      
+      
+      <ns0:Type>1</ns0:Type>
+      
+      
+      
+      
+      
+      
+      <ns0:IsNull>0</ns0:IsNull>
+      
+      
+      
+      
+      
+      
+      <ns0:CreateDate>2026-12-11T01:00:00</ns0:CreateDate>
+      
+      
+      
+      
+      
+      
+      <ns0:OutlineLevel>2</ns0:OutlineLevel>
+      
+      
+      
+      
+      
+      
+      <ns0:Priority>500</ns0:Priority>
+      
+      
+      
+      
+      
+      
+      <ns0:Start>2022-10-30T08:00:00</ns0:Start>
+      
+      
+      
+      
+      
+      
+      <ns0:Finish>2022-11-11T17:00:00</ns0:Finish>
+      
+      
+      
+      
+      
+      
+      <ns0:Duration>PT64H0M0S</ns0:Duration>
+      
+      
+      
+      
+      
+      
+      <ns0:DurationFormat>7</ns0:DurationFormat>
+      
+      
+      
+      
+      
+      
+      <ns0:Work>PT0H0M0S</ns0:Work>
+      
+      
+      
+      
+      
+      
+      <ns0:PercentComplete>0</ns0:PercentComplete>
+      
+      
+      
+      
+      
+      
+      <ns0:Summary>0</ns0:Summary>
+      
+      
+      
+      
+      
+      
+      <ns0:Milestone>0</ns0:Milestone>
+      
+      
+      
+      
+      
+      
+      <ns0:CalendarUID>1</ns0:CalendarUID>
+      
+      
+      
+      
+      
+      
+      <ns0:ConstraintType>0</ns0:ConstraintType>
+      
+      
+      
+      
+      
+      
+      <ns0:EffortDriven>0</ns0:EffortDriven>
+      
+      
+      
+      
+      
+      
+      <ns0:Recurring>0</ns0:Recurring>
+      
+      
+      
+      
+      
+      
+      <ns0:OverAllocated>0</ns0:OverAllocated>
+      
+      
+      
+      
+      
+      
+      <ns0:Estimated>0</ns0:Estimated>
+      
+      
+      
+      
+      
+      
+      <ns0:IgnoreResourceCalendar>1</ns0:IgnoreResourceCalendar>
+      
+      
+      
+      
+      
+      
+      <ns0:HideBar>0</ns0:HideBar>
+      
+      
+      
+      
+      
+      
+      <ns0:Rollup>0</ns0:Rollup>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWS>0</ns0:BCWS>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWP>0</ns0:BCWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ACWP>0</ns0:ACWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualCost>0</ns0:ActualCost>
+      
+      
+      
+      
+      
+      
+      <ns0:Cost>0</ns0:Cost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCost>0</ns0:FixedCost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCostAccrual>3</ns0:FixedCostAccrual>
+      
+      
+      
+      
+      
+      
+      <ns0:FreeSlack>0</ns0:FreeSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:TotalSlack>0</ns0:TotalSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:Critical>0</ns0:Critical>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubproject>0</ns0:IsSubproject>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubprojectReadOnly>0</ns0:IsSubprojectReadOnly>
+      
+      
+      
+      
+      
+      
+      <ns0:ExternalTask>0</ns0:ExternalTask>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualDuration>PT0H0M0S</ns0:ActualDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:RemainingDuration>PT64H0M0S</ns0:RemainingDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:WBS>3.4</ns0:WBS>
+      
+      
+      <ns0:OutlineNumber>3.4</ns0:OutlineNumber>
+      
+    
+    </ns0:Task>
+    
+    
+    
+    
+    
+    
+    <ns0:Task>
+      
+      
+      
+      
+      
+      
+      <ns0:UID>17</ns0:UID>
+      
+      
+      
+      
+      
+      
+      <ns0:ID>17</ns0:ID>
+      
+      
+      
+      
+      
+      
+      <ns0:Name>Documenting</ns0:Name>
+      
+      
+      
+      
+      
+      
+      <ns0:Type>1</ns0:Type>
+      
+      
+      
+      
+      
+      
+      <ns0:IsNull>0</ns0:IsNull>
+      
+      
+      
+      
+      
+      
+      <ns0:CreateDate>2026-12-11T01:00:00</ns0:CreateDate>
+      
+      
+      
+      
+      
+      
+      <ns0:OutlineLevel>2</ns0:OutlineLevel>
+      
+      
+      
+      
+      
+      
+      <ns0:Priority>500</ns0:Priority>
+      
+      
+      
+      
+      
+      
+      <ns0:Start>2022-10-30T08:00:00</ns0:Start>
+      
+      
+      
+      
+      
+      
+      <ns0:Finish>2022-11-12T17:00:00</ns0:Finish>
+      
+      
+      
+      
+      
+      
+      <ns0:Duration>PT80H0M0S</ns0:Duration>
+      
+      
+      
+      
+      
+      
+      <ns0:DurationFormat>7</ns0:DurationFormat>
+      
+      
+      
+      
+      
+      
+      <ns0:Work>PT0H0M0S</ns0:Work>
+      
+      
+      
+      
+      
+      
+      <ns0:PercentComplete>0</ns0:PercentComplete>
+      
+      
+      
+      
+      
+      
+      <ns0:Summary>0</ns0:Summary>
+      
+      
+      
+      
+      
+      
+      <ns0:Milestone>0</ns0:Milestone>
+      
+      
+      
+      
+      
+      
+      <ns0:CalendarUID>1</ns0:CalendarUID>
+      
+      
+      
+      
+      
+      
+      <ns0:ConstraintType>0</ns0:ConstraintType>
+      
+      
+      
+      
+      
+      
+      <ns0:EffortDriven>0</ns0:EffortDriven>
+      
+      
+      
+      
+      
+      
+      <ns0:Recurring>0</ns0:Recurring>
+      
+      
+      
+      
+      
+      
+      <ns0:OverAllocated>0</ns0:OverAllocated>
+      
+      
+      
+      
+      
+      
+      <ns0:Estimated>0</ns0:Estimated>
+      
+      
+      
+      
+      
+      
+      <ns0:IgnoreResourceCalendar>1</ns0:IgnoreResourceCalendar>
+      
+      
+      
+      
+      
+      
+      <ns0:HideBar>0</ns0:HideBar>
+      
+      
+      
+      
+      
+      
+      <ns0:Rollup>0</ns0:Rollup>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWS>0</ns0:BCWS>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWP>0</ns0:BCWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ACWP>0</ns0:ACWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualCost>0</ns0:ActualCost>
+      
+      
+      
+      
+      
+      
+      <ns0:Cost>0</ns0:Cost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCost>0</ns0:FixedCost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCostAccrual>3</ns0:FixedCostAccrual>
+      
+      
+      
+      
+      
+      
+      <ns0:FreeSlack>0</ns0:FreeSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:TotalSlack>0</ns0:TotalSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:Critical>0</ns0:Critical>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubproject>0</ns0:IsSubproject>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubprojectReadOnly>0</ns0:IsSubprojectReadOnly>
+      
+      
+      
+      
+      
+      
+      <ns0:ExternalTask>0</ns0:ExternalTask>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualDuration>PT0H0M0S</ns0:ActualDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:RemainingDuration>PT80H0M0S</ns0:RemainingDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:WBS>3.5</ns0:WBS>
+      
+      
+      <ns0:OutlineNumber>3.5</ns0:OutlineNumber>
+      
+    
+    </ns0:Task>
+    
+    
+    
+    
+    
+    
+    <ns0:Task>
+      
+      
+      
+      
+      
+      
+      <ns0:UID>18</ns0:UID>
+      
+      
+      
+      
+      
+      
+      <ns0:ID>18</ns0:ID>
+      
+      
+      
+      
+      
+      
+      <ns0:Name>Testing</ns0:Name>
+      
+      
+      
+      
+      
+      
+      <ns0:Type>1</ns0:Type>
+      
+      
+      
+      
+      
+      
+      <ns0:IsNull>0</ns0:IsNull>
+      
+      
+      
+      
+      
+      
+      <ns0:CreateDate>2026-12-11T01:00:00</ns0:CreateDate>
+      
+      
+      
+      
+      
+      
+      <ns0:OutlineLevel>1</ns0:OutlineLevel>
+      
+      
+      
+      
+      
+      
+      <ns0:Priority>500</ns0:Priority>
+      
+      
+      
+      
+      
+      
+      <ns0:Start>2022-11-03T08:00:00</ns0:Start>
+      
+      
+      
+      
+      
+      
+      <ns0:Finish>2022-11-14T17:00:00</ns0:Finish>
+      
+      
+      
+      
+      
+      
+      <ns0:Duration>PT80H0M0S</ns0:Duration>
+      
+      
+      
+      
+      
+      
+      <ns0:DurationFormat>7</ns0:DurationFormat>
+      
+      
+      
+      
+      
+      
+      <ns0:Work>PT0H0M0S</ns0:Work>
+      
+      
+      
+      
+      
+      
+      <ns0:PercentComplete>0</ns0:PercentComplete>
+      
+      
+      
+      
+      
+      
+      <ns0:Summary>1</ns0:Summary>
+      
+      
+      
+      
+      
+      
+      <ns0:Milestone>0</ns0:Milestone>
+      
+      
+      
+      
+      
+      
+      <ns0:CalendarUID>1</ns0:CalendarUID>
+      
+      
+      
+      
+      
+      
+      <ns0:ConstraintType>0</ns0:ConstraintType>
+      
+      
+      
+      
+      
+      
+      <ns0:EffortDriven>0</ns0:EffortDriven>
+      
+      
+      
+      
+      
+      
+      <ns0:Recurring>0</ns0:Recurring>
+      
+      
+      
+      
+      
+      
+      <ns0:OverAllocated>0</ns0:OverAllocated>
+      
+      
+      
+      
+      
+      
+      <ns0:Estimated>0</ns0:Estimated>
+      
+      
+      
+      
+      
+      
+      <ns0:IgnoreResourceCalendar>1</ns0:IgnoreResourceCalendar>
+      
+      
+      
+      
+      
+      
+      <ns0:HideBar>0</ns0:HideBar>
+      
+      
+      
+      
+      
+      
+      <ns0:Rollup>0</ns0:Rollup>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWS>0</ns0:BCWS>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWP>0</ns0:BCWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ACWP>0</ns0:ACWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualCost>0</ns0:ActualCost>
+      
+      
+      
+      
+      
+      
+      <ns0:Cost>0</ns0:Cost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCost>0</ns0:FixedCost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCostAccrual>3</ns0:FixedCostAccrual>
+      
+      
+      
+      
+      
+      
+      <ns0:FreeSlack>0</ns0:FreeSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:TotalSlack>0</ns0:TotalSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:Critical>0</ns0:Critical>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubproject>0</ns0:IsSubproject>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubprojectReadOnly>0</ns0:IsSubprojectReadOnly>
+      
+      
+      
+      
+      
+      
+      <ns0:ExternalTask>0</ns0:ExternalTask>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualDuration>PT0H0M0S</ns0:ActualDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:RemainingDuration>PT80H0M0S</ns0:RemainingDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:WBS>4</ns0:WBS>
+      
+      
+      <ns0:OutlineNumber>4</ns0:OutlineNumber>
+      
+    
+    </ns0:Task>
+    
+    
+    
+    
+    
+    
+    <ns0:Task>
+      
+      
+      
+      
+      
+      
+      <ns0:UID>19</ns0:UID>
+      
+      
+      
+      
+      
+      
+      <ns0:ID>19</ns0:ID>
+      
+      
+      
+      
+      
+      
+      <ns0:Name>Unit Testing</ns0:Name>
+      
+      
+      
+      
+      
+      
+      <ns0:Type>1</ns0:Type>
+      
+      
+      
+      
+      
+      
+      <ns0:IsNull>0</ns0:IsNull>
+      
+      
+      
+      
+      
+      
+      <ns0:CreateDate>2026-12-11T01:00:00</ns0:CreateDate>
+      
+      
+      
+      
+      
+      
+      <ns0:OutlineLevel>2</ns0:OutlineLevel>
+      
+      
+      
+      
+      
+      
+      <ns0:Priority>500</ns0:Priority>
+      
+      
+      
+      
+      
+      
+      <ns0:Start>2022-11-03T08:00:00</ns0:Start>
+      
+      
+      
+      
+      
+      
+      <ns0:Finish>2022-11-14T17:00:00</ns0:Finish>
+      
+      
+      
+      
+      
+      
+      <ns0:Duration>PT80H0M0S</ns0:Duration>
+      
+      
+      
+      
+      
+      
+      <ns0:DurationFormat>7</ns0:DurationFormat>
+      
+      
+      
+      
+      
+      
+      <ns0:Work>PT0H0M0S</ns0:Work>
+      
+      
+      
+      
+      
+      
+      <ns0:PercentComplete>0</ns0:PercentComplete>
+      
+      
+      
+      
+      
+      
+      <ns0:Summary>0</ns0:Summary>
+      
+      
+      
+      
+      
+      
+      <ns0:Milestone>0</ns0:Milestone>
+      
+      
+      
+      
+      
+      
+      <ns0:CalendarUID>1</ns0:CalendarUID>
+      
+      
+      
+      
+      
+      
+      <ns0:ConstraintType>0</ns0:ConstraintType>
+      
+      
+      
+      
+      
+      
+      <ns0:EffortDriven>0</ns0:EffortDriven>
+      
+      
+      
+      
+      
+      
+      <ns0:Recurring>0</ns0:Recurring>
+      
+      
+      
+      
+      
+      
+      <ns0:OverAllocated>0</ns0:OverAllocated>
+      
+      
+      
+      
+      
+      
+      <ns0:Estimated>0</ns0:Estimated>
+      
+      
+      
+      
+      
+      
+      <ns0:IgnoreResourceCalendar>1</ns0:IgnoreResourceCalendar>
+      
+      
+      
+      
+      
+      
+      <ns0:HideBar>0</ns0:HideBar>
+      
+      
+      
+      
+      
+      
+      <ns0:Rollup>0</ns0:Rollup>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWS>0</ns0:BCWS>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWP>0</ns0:BCWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ACWP>0</ns0:ACWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualCost>0</ns0:ActualCost>
+      
+      
+      
+      
+      
+      
+      <ns0:Cost>0</ns0:Cost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCost>0</ns0:FixedCost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCostAccrual>3</ns0:FixedCostAccrual>
+      
+      
+      
+      
+      
+      
+      <ns0:FreeSlack>0</ns0:FreeSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:TotalSlack>0</ns0:TotalSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:Critical>0</ns0:Critical>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubproject>0</ns0:IsSubproject>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubprojectReadOnly>0</ns0:IsSubprojectReadOnly>
+      
+      
+      
+      
+      
+      
+      <ns0:ExternalTask>0</ns0:ExternalTask>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualDuration>PT0H0M0S</ns0:ActualDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:RemainingDuration>PT80H0M0S</ns0:RemainingDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:WBS>4.1</ns0:WBS>
+      
+      
+      <ns0:OutlineNumber>4.1</ns0:OutlineNumber>
+      
+    
+    </ns0:Task>
+    
+    
+    
+    
+    
+    
+    <ns0:Task>
+      
+      
+      
+      
+      
+      
+      <ns0:UID>20</ns0:UID>
+      
+      
+      
+      
+      
+      
+      <ns0:ID>20</ns0:ID>
+      
+      
+      
+      
+      
+      
+      <ns0:Name>Integration Testing</ns0:Name>
+      
+      
+      
+      
+      
+      
+      <ns0:Type>1</ns0:Type>
+      
+      
+      
+      
+      
+      
+      <ns0:IsNull>0</ns0:IsNull>
+      
+      
+      
+      
+      
+      
+      <ns0:CreateDate>2026-12-11T01:00:00</ns0:CreateDate>
+      
+      
+      
+      
+      
+      
+      <ns0:OutlineLevel>2</ns0:OutlineLevel>
+      
+      
+      
+      
+      
+      
+      <ns0:Priority>500</ns0:Priority>
+      
+      
+      
+      
+      
+      
+      <ns0:Start>2022-11-03T08:00:00</ns0:Start>
+      
+      
+      
+      
+      
+      
+      <ns0:Finish>2022-11-07T17:00:00</ns0:Finish>
+      
+      
+      
+      
+      
+      
+      <ns0:Duration>PT40H0M0S</ns0:Duration>
+      
+      
+      
+      
+      
+      
+      <ns0:DurationFormat>7</ns0:DurationFormat>
+      
+      
+      
+      
+      
+      
+      <ns0:Work>PT0H0M0S</ns0:Work>
+      
+      
+      
+      
+      
+      
+      <ns0:PercentComplete>0</ns0:PercentComplete>
+      
+      
+      
+      
+      
+      
+      <ns0:Summary>0</ns0:Summary>
+      
+      
+      
+      
+      
+      
+      <ns0:Milestone>0</ns0:Milestone>
+      
+      
+      
+      
+      
+      
+      <ns0:CalendarUID>1</ns0:CalendarUID>
+      
+      
+      
+      
+      
+      
+      <ns0:ConstraintType>0</ns0:ConstraintType>
+      
+      
+      
+      
+      
+      
+      <ns0:EffortDriven>0</ns0:EffortDriven>
+      
+      
+      
+      
+      
+      
+      <ns0:Recurring>0</ns0:Recurring>
+      
+      
+      
+      
+      
+      
+      <ns0:OverAllocated>0</ns0:OverAllocated>
+      
+      
+      
+      
+      
+      
+      <ns0:Estimated>0</ns0:Estimated>
+      
+      
+      
+      
+      
+      
+      <ns0:IgnoreResourceCalendar>1</ns0:IgnoreResourceCalendar>
+      
+      
+      
+      
+      
+      
+      <ns0:HideBar>0</ns0:HideBar>
+      
+      
+      
+      
+      
+      
+      <ns0:Rollup>0</ns0:Rollup>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWS>0</ns0:BCWS>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWP>0</ns0:BCWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ACWP>0</ns0:ACWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualCost>0</ns0:ActualCost>
+      
+      
+      
+      
+      
+      
+      <ns0:Cost>0</ns0:Cost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCost>0</ns0:FixedCost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCostAccrual>3</ns0:FixedCostAccrual>
+      
+      
+      
+      
+      
+      
+      <ns0:FreeSlack>0</ns0:FreeSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:TotalSlack>0</ns0:TotalSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:Critical>0</ns0:Critical>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubproject>0</ns0:IsSubproject>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubprojectReadOnly>0</ns0:IsSubprojectReadOnly>
+      
+      
+      
+      
+      
+      
+      <ns0:ExternalTask>0</ns0:ExternalTask>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualDuration>PT0H0M0S</ns0:ActualDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:RemainingDuration>PT40H0M0S</ns0:RemainingDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:WBS>4.2</ns0:WBS>
+      
+      
+      <ns0:OutlineNumber>4.2</ns0:OutlineNumber>
+      
+    
+    </ns0:Task>
+    
+    
+    
+    
+    
+    
+    <ns0:Task>
+      
+      
+      
+      
+      
+      
+      <ns0:UID>21</ns0:UID>
+      
+      
+      
+      
+      
+      
+      <ns0:ID>21</ns0:ID>
+      
+      
+      
+      
+      
+      
+      <ns0:Name>System Testing</ns0:Name>
+      
+      
+      
+      
+      
+      
+      <ns0:Type>1</ns0:Type>
+      
+      
+      
+      
+      
+      
+      <ns0:IsNull>0</ns0:IsNull>
+      
+      
+      
+      
+      
+      
+      <ns0:CreateDate>2026-12-11T01:00:00</ns0:CreateDate>
+      
+      
+      
+      
+      
+      
+      <ns0:OutlineLevel>2</ns0:OutlineLevel>
+      
+      
+      
+      
+      
+      
+      <ns0:Priority>500</ns0:Priority>
+      
+      
+      
+      
+      
+      
+      <ns0:Start>2022-11-03T08:00:00</ns0:Start>
+      
+      
+      
+      
+      
+      
+      <ns0:Finish>2022-11-07T17:00:00</ns0:Finish>
+      
+      
+      
+      
+      
+      
+      <ns0:Duration>PT40H0M0S</ns0:Duration>
+      
+      
+      
+      
+      
+      
+      <ns0:DurationFormat>7</ns0:DurationFormat>
+      
+      
+      
+      
+      
+      
+      <ns0:Work>PT0H0M0S</ns0:Work>
+      
+      
+      
+      
+      
+      
+      <ns0:PercentComplete>0</ns0:PercentComplete>
+      
+      
+      
+      
+      
+      
+      <ns0:Summary>0</ns0:Summary>
+      
+      
+      
+      
+      
+      
+      <ns0:Milestone>0</ns0:Milestone>
+      
+      
+      
+      
+      
+      
+      <ns0:CalendarUID>1</ns0:CalendarUID>
+      
+      
+      
+      
+      
+      
+      <ns0:ConstraintType>0</ns0:ConstraintType>
+      
+      
+      
+      
+      
+      
+      <ns0:EffortDriven>0</ns0:EffortDriven>
+      
+      
+      
+      
+      
+      
+      <ns0:Recurring>0</ns0:Recurring>
+      
+      
+      
+      
+      
+      
+      <ns0:OverAllocated>0</ns0:OverAllocated>
+      
+      
+      
+      
+      
+      
+      <ns0:Estimated>0</ns0:Estimated>
+      
+      
+      
+      
+      
+      
+      <ns0:IgnoreResourceCalendar>1</ns0:IgnoreResourceCalendar>
+      
+      
+      
+      
+      
+      
+      <ns0:HideBar>0</ns0:HideBar>
+      
+      
+      
+      
+      
+      
+      <ns0:Rollup>0</ns0:Rollup>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWS>0</ns0:BCWS>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWP>0</ns0:BCWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ACWP>0</ns0:ACWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualCost>0</ns0:ActualCost>
+      
+      
+      
+      
+      
+      
+      <ns0:Cost>0</ns0:Cost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCost>0</ns0:FixedCost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCostAccrual>3</ns0:FixedCostAccrual>
+      
+      
+      
+      
+      
+      
+      <ns0:FreeSlack>0</ns0:FreeSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:TotalSlack>0</ns0:TotalSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:Critical>0</ns0:Critical>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubproject>0</ns0:IsSubproject>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubprojectReadOnly>0</ns0:IsSubprojectReadOnly>
+      
+      
+      
+      
+      
+      
+      <ns0:ExternalTask>0</ns0:ExternalTask>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualDuration>PT0H0M0S</ns0:ActualDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:RemainingDuration>PT40H0M0S</ns0:RemainingDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:WBS>4.3</ns0:WBS>
+      
+      
+      <ns0:OutlineNumber>4.3</ns0:OutlineNumber>
+      
+    
+    </ns0:Task>
+    
+    
+    
+    
+    
+    
+    <ns0:Task>
+      
+      
+      
+      
+      
+      
+      <ns0:UID>22</ns0:UID>
+      
+      
+      
+      
+      
+      
+      <ns0:ID>22</ns0:ID>
+      
+      
+      
+      
+      
+      
+      <ns0:Name>Acceptance Testing</ns0:Name>
+      
+      
+      
+      
+      
+      
+      <ns0:Type>1</ns0:Type>
+      
+      
+      
+      
+      
+      
+      <ns0:IsNull>0</ns0:IsNull>
+      
+      
+      
+      
+      
+      
+      <ns0:CreateDate>2026-12-11T01:00:00</ns0:CreateDate>
+      
+      
+      
+      
+      
+      
+      <ns0:OutlineLevel>2</ns0:OutlineLevel>
+      
+      
+      
+      
+      
+      
+      <ns0:Priority>500</ns0:Priority>
+      
+      
+      
+      
+      
+      
+      <ns0:Start>2022-11-03T08:00:00</ns0:Start>
+      
+      
+      
+      
+      
+      
+      <ns0:Finish>2022-11-10T17:00:00</ns0:Finish>
+      
+      
+      
+      
+      
+      
+      <ns0:Duration>PT48H0M0S</ns0:Duration>
+      
+      
+      
+      
+      
+      
+      <ns0:DurationFormat>7</ns0:DurationFormat>
+      
+      
+      
+      
+      
+      
+      <ns0:Work>PT0H0M0S</ns0:Work>
+      
+      
+      
+      
+      
+      
+      <ns0:PercentComplete>0</ns0:PercentComplete>
+      
+      
+      
+      
+      
+      
+      <ns0:Summary>0</ns0:Summary>
+      
+      
+      
+      
+      
+      
+      <ns0:Milestone>0</ns0:Milestone>
+      
+      
+      
+      
+      
+      
+      <ns0:CalendarUID>1</ns0:CalendarUID>
+      
+      
+      
+      
+      
+      
+      <ns0:ConstraintType>0</ns0:ConstraintType>
+      
+      
+      
+      
+      
+      
+      <ns0:EffortDriven>0</ns0:EffortDriven>
+      
+      
+      
+      
+      
+      
+      <ns0:Recurring>0</ns0:Recurring>
+      
+      
+      
+      
+      
+      
+      <ns0:OverAllocated>0</ns0:OverAllocated>
+      
+      
+      
+      
+      
+      
+      <ns0:Estimated>0</ns0:Estimated>
+      
+      
+      
+      
+      
+      
+      <ns0:IgnoreResourceCalendar>1</ns0:IgnoreResourceCalendar>
+      
+      
+      
+      
+      
+      
+      <ns0:HideBar>0</ns0:HideBar>
+      
+      
+      
+      
+      
+      
+      <ns0:Rollup>0</ns0:Rollup>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWS>0</ns0:BCWS>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWP>0</ns0:BCWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ACWP>0</ns0:ACWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualCost>0</ns0:ActualCost>
+      
+      
+      
+      
+      
+      
+      <ns0:Cost>0</ns0:Cost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCost>0</ns0:FixedCost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCostAccrual>3</ns0:FixedCostAccrual>
+      
+      
+      
+      
+      
+      
+      <ns0:FreeSlack>0</ns0:FreeSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:TotalSlack>0</ns0:TotalSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:Critical>0</ns0:Critical>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubproject>0</ns0:IsSubproject>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubprojectReadOnly>0</ns0:IsSubprojectReadOnly>
+      
+      
+      
+      
+      
+      
+      <ns0:ExternalTask>0</ns0:ExternalTask>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualDuration>PT0H0M0S</ns0:ActualDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:RemainingDuration>PT48H0M0S</ns0:RemainingDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:WBS>4.4</ns0:WBS>
+      
+      
+      <ns0:OutlineNumber>4.4</ns0:OutlineNumber>
+      
+    
+    </ns0:Task>
+    
+    
+    
+    
+    
+    
+    <ns0:Task>
+      
+      
+      
+      
+      
+      
+      <ns0:UID>23</ns0:UID>
+      
+      
+      
+      
+      
+      
+      <ns0:ID>23</ns0:ID>
+      
+      
+      
+      
+      
+      
+      <ns0:Name>Deployment</ns0:Name>
+      
+      
+      
+      
+      
+      
+      <ns0:Type>1</ns0:Type>
+      
+      
+      
+      
+      
+      
+      <ns0:IsNull>0</ns0:IsNull>
+      
+      
+      
+      
+      
+      
+      <ns0:CreateDate>2026-12-11T01:00:00</ns0:CreateDate>
+      
+      
+      
+      
+      
+      
+      <ns0:OutlineLevel>2</ns0:OutlineLevel>
+      
+      
+      
+      
+      
+      
+      <ns0:Priority>500</ns0:Priority>
+      
+      
+      
+      
+      
+      
+      <ns0:Start>2022-11-03T08:00:00</ns0:Start>
+      
+      
+      
+      
+      
+      
+      <ns0:Finish>2022-11-06T17:00:00</ns0:Finish>
+      
+      
+      
+      
+      
+      
+      <ns0:Duration>PT32H0M0S</ns0:Duration>
+      
+      
+      
+      
+      
+      
+      <ns0:DurationFormat>7</ns0:DurationFormat>
+      
+      
+      
+      
+      
+      
+      <ns0:Work>PT0H0M0S</ns0:Work>
+      
+      
+      
+      
+      
+      
+      <ns0:PercentComplete>0</ns0:PercentComplete>
+      
+      
+      
+      
+      
+      
+      <ns0:Summary>0</ns0:Summary>
+      
+      
+      
+      
+      
+      
+      <ns0:Milestone>0</ns0:Milestone>
+      
+      
+      
+      
+      
+      
+      <ns0:CalendarUID>1</ns0:CalendarUID>
+      
+      
+      
+      
+      
+      
+      <ns0:ConstraintType>0</ns0:ConstraintType>
+      
+      
+      
+      
+      
+      
+      <ns0:EffortDriven>0</ns0:EffortDriven>
+      
+      
+      
+      
+      
+      
+      <ns0:Recurring>0</ns0:Recurring>
+      
+      
+      
+      
+      
+      
+      <ns0:OverAllocated>0</ns0:OverAllocated>
+      
+      
+      
+      
+      
+      
+      <ns0:Estimated>0</ns0:Estimated>
+      
+      
+      
+      
+      
+      
+      <ns0:IgnoreResourceCalendar>1</ns0:IgnoreResourceCalendar>
+      
+      
+      
+      
+      
+      
+      <ns0:HideBar>0</ns0:HideBar>
+      
+      
+      
+      
+      
+      
+      <ns0:Rollup>0</ns0:Rollup>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWS>0</ns0:BCWS>
+      
+      
+      
+      
+      
+      
+      <ns0:BCWP>0</ns0:BCWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ACWP>0</ns0:ACWP>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualCost>0</ns0:ActualCost>
+      
+      
+      
+      
+      
+      
+      <ns0:Cost>0</ns0:Cost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCost>0</ns0:FixedCost>
+      
+      
+      
+      
+      
+      
+      <ns0:FixedCostAccrual>3</ns0:FixedCostAccrual>
+      
+      
+      
+      
+      
+      
+      <ns0:FreeSlack>0</ns0:FreeSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:TotalSlack>0</ns0:TotalSlack>
+      
+      
+      
+      
+      
+      
+      <ns0:Critical>0</ns0:Critical>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubproject>0</ns0:IsSubproject>
+      
+      
+      
+      
+      
+      
+      <ns0:IsSubprojectReadOnly>0</ns0:IsSubprojectReadOnly>
+      
+      
+      
+      
+      
+      
+      <ns0:ExternalTask>0</ns0:ExternalTask>
+      
+      
+      
+      
+      
+      
+      <ns0:ActualDuration>PT0H0M0S</ns0:ActualDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:RemainingDuration>PT32H0M0S</ns0:RemainingDuration>
+      
+      
+      
+      
+      
+      
+      <ns0:WBS>4.5</ns0:WBS>
+      
+      
+      <ns0:OutlineNumber>4.5</ns0:OutlineNumber>
+      
+    
+    </ns0:Task>
+    
+    
+    
+  
+  
+  
+  </ns0:Tasks>
+  
+  
+  
+
+
+
+</ns0:Project>
