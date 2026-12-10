@@ -1,0 +1,105 @@
+C Code 
+#include <stdio.h>
+
+int main()
+{
+    int a[3][3], b[3][3], c[3][3];
+    int i, j, k, m, n, p, q;
+
+    // Input dimensions of first matrix
+    printf("Enter 1st matrix number of rows and columns: ");
+    scanf("%d%d", &m, &n);
+
+    // Input dimensions of second matrix
+    printf("Enter 2nd matrix number of rows and columns: ");
+    scanf("%d%d", &p, &q);
+
+    // Validate matrix dimensions
+    if (m < 1 || m > 3 || n < 1 || n > 3 ||
+        p < 1 || p > 3 || q < 1 || q > 3)
+    {
+        printf("Invalid dimensions! Maximum size is 3x3.\n");
+        return 1;
+    }
+
+    // Check whether multiplication is possible
+    if (n != p)
+    {
+        printf("Matrix multiplication is not possible.\n");
+        return 1;
+    }
+
+    // Input first matrix
+    printf("\nEnter the elements of first matrix:\n");
+
+    for (i = 0; i < m; i++)
+    {
+        for (j = 0; j < n; j++)
+        {
+            scanf("%d", &a[i][j]);
+        }
+    }
+
+    // Display first matrix
+    printf("\nFirst matrix is:\n");
+
+    for (i = 0; i < m; i++)
+    {
+        for (j = 0; j < n; j++)
+        {
+            printf("%d\t", a[i][j]);
+        }
+        printf("\n");
+    }
+
+    // Input second matrix
+    printf("\nEnter the elements of second matrix:\n");
+
+    for (i = 0; i < p; i++)
+    {
+        for (j = 0; j < q; j++)
+        {
+            scanf("%d", &b[i][j]);
+        }
+    }
+
+    // Display second matrix
+    printf("\nSecond matrix is:\n");
+
+    for (i = 0; i < p; i++)
+    {
+        for (j = 0; j < q; j++)
+        {
+            printf("%d\t", b[i][j]);
+        }
+        printf("\n");
+    }
+
+    // Matrix multiplication
+    for (i = 0; i < m; i++)
+    {
+        for (j = 0; j < q; j++)
+        {
+            c[i][j] = 0;
+
+            for (k = 0; k < n; k++)
+            {
+                c[i][j] = c[i][j] + a[i][k] * b[k][j];
+            }
+        }
+    }
+
+    // Display resultant matrix
+    printf("\nProduct of two matrices is:\n");
+
+    for (i = 0; i < m; i++)
+    {
+        for (j = 0; j < q; j++)
+        {
+            printf("%d\t", c[i][j]);
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
